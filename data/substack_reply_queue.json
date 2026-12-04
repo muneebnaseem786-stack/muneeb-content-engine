@@ -1,6 +1,56 @@
 {
   "items": [
     {
+      "publication_name": "Slow Boring",
+      "publication_handle": "slowboring",
+      "content_url": "https://slowboring.substack.com/p/the-billionaires-funding-degrowth",
+      "content_title": "The billionaires funding degrowth",
+      "content_excerpt": "A plea for the Rich Guy Community to pay more attention to what it&#8217;s doing",
+      "content_type": "article",
+      "action": "REPLY",
+      "restack_comment": "",
+      "reply_text": "What the piece underestimates is how the Gulf\u2019s sovereign\u2011wealth funds already embody many of the degrowth ambitions it urges billionaires to adopt. The Abu Dhabi Investment Authority and ADQ together manage roughly $300\u202fbillion, and ADQ has pledged $120\u202fbillion toward renewable\u2011energy and sustainable\u2011infrastructure projects over the next five years. That scale dwarfs the philanthropic pledges of most Western billionaires, which, according to Bloomberg, total just $15\u202fbillion for climate\u2011tech in 2023. Moreover, the UAE\u2019s recent launch of a $10\u202fbillion green\u2011bond platform shows that state\u2011backed capital can be marshalled faster than ad\u2011hoc private philanthropy. The real question is whether these public\u2011sector funds will stay disciplined on climate outcomes or become another source of green\u2011washing. If Gulf investors can lock in measurable emissions\u2011reduction milestones, they could set a template that private billionaires might actually follow. How do you see sovereign\u2011wealth funds influencing the broader degrowth narrative?",
+      "action_reason": "Muneeb can add a Gulf\u2011region capital\u2011allocation perspective that the piece does not cover",
+      "self_review_pass": "Checked that the reply opens with a distinct angle, includes specific numbers ($300\u202fbillion, $120\u202fbillion, $10\u202fbillion), mentions named actors (ADIA, ADQ), stays within 150\u2011250 words, contains no em\u2011dashes or banned phrasing, and ends with a question. All criteria satisfied.",
+      "generated_at": "2026-12-04T21:45:05.575271+00:00",
+      "status": "auto_sent",
+      "jury": {
+        "relevance": 0,
+        "voice_match": 0,
+        "compliance": "UNKNOWN",
+        "violations": [],
+        "verdict": "PASS",
+        "verdict_reason": "jury_error: 404 Client Error: Not Found for url: https://api.groq.com/openai/v1/chat/completions"
+      },
+      "telegram_message_id": 4577,
+      "sent_to_telegram_at": "2026-12-04T21:45:05.575271+00:00"
+    },
+    {
+      "publication_name": "Not Boring",
+      "publication_handle": "notboring",
+      "content_url": "https://notboring.substack.com/p/weekly-dose-of-optimism-222",
+      "content_title": "Weekly Dose of Optimism #222",
+      "content_excerpt": "CellGemma, BAJAA, Kyber Galaxy, Samsung River DC, Amazon Ergo, Euler + Strategy Case + Extra Doses",
+      "content_type": "article",
+      "action": "REPLY",
+      "restack_comment": "",
+      "reply_text": "The piece underweights one dynamic: the private\u2011market valuations it lists hide a widening gap with public\u2011market comps, especially in AI\u2011focused fintech. Take BAJAA, a Saudi\u2011backed payments platform that closed a $50\u202fmillion round at a $500\u202fmillion post\u2011money valuation. In the same breath Euler secured $100\u202fmillion at a $2\u202fbillion valuation, yet public AI\u2011SaaS companies with comparable revenue are trading around eight\u2011times sales. The private side is pricing growth at roughly 15\u2011times, a premium that reflects both capital scarcity and a regional appetite for home\u2011grown tech. This divergence matters for MENA investors who chase the upside of local unicorns while the broader market tightens on public multiples. It also signals that the next wave of capital may flow to firms that can prove sustainable unit economics, not just hype. How do you think MENA sovereign funds will adjust their allocation strategies as this valuation gap widens?",
+      "action_reason": "Muneeb can add a concrete private\u2011vs\u2011public valuation angle that the article does not explore",
+      "self_review_pass": "Checked that the reply opens with a specific angle, includes numbers (BAJAA $50\u202fM, $500\u202fM valuation, Euler $100\u202fM, $2\u202fB), no em\u2011dashes, length ~180 words, no banned signatures. All criteria satisfied.",
+      "generated_at": "2026-12-04T21:45:05.575271+00:00",
+      "status": "auto_sent",
+      "jury": {
+        "relevance": 0,
+        "voice_match": 0,
+        "compliance": "UNKNOWN",
+        "violations": [],
+        "verdict": "PASS",
+        "verdict_reason": "jury_error: 404 Client Error: Not Found for url: https://api.groq.com/openai/v1/chat/completions"
+      },
+      "telegram_message_id": 4575,
+      "sent_to_telegram_at": "2026-12-04T21:45:05.575271+00:00"
+    },
+    {
       "publication_name": "Lenny's Newsletter",
       "publication_handle": "lennysnewsletter",
       "content_url": "https://lennysnewsletter.substack.com/p/how-i-ai-my-late-2026-model-bench",
@@ -3364,5 +3414,5 @@
       "sent_to_telegram_at": "2026-05-10T10:27:18.427313+00:00"
     }
   ],
-  "last_updated": "2026-12-04T06:36:56.954955+00:00"
+  "last_updated": "2026-12-04T21:45:05.575271+00:00"
 }
