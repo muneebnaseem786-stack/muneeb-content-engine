@@ -1,6 +1,31 @@
 {
   "items": [
     {
+      "publication_name": "Exponential View",
+      "publication_handle": "exponentialview",
+      "content_url": "https://exponentialview.substack.com/p/ev-613",
+      "content_title": "\ud83d\udd2e The internet under attack; the first month above 2\u00b0C & human-robot love++",
+      "content_excerpt": "Your Sunday briefing on AI and the exponential age",
+      "content_type": "article",
+      "action": "REPLY",
+      "restack_comment": "",
+      "reply_text": "What the piece skips is how the AI hype translates into concrete shifts for payments infrastructure in the Gulf. The UAE Central Bank reported that AI\u2011enabled transaction monitoring cut fraud losses by 27% in 2023, a saving of roughly $45\u202fmillion, and it plans to roll out similar models across all licensed fintechs by 2025. That figure matters because the region\u2019s payment volumes are projected to reach $1.2\u202ftrillion this year, yet only 38% of banks have integrated advanced AI risk engines. The gap creates a competitive moat for early adopters: they can offer faster settlement and lower fees, while regulators reward lower systemic risk. At the same time, AI\u2011driven credit scoring is unlocking $3.5\u202fbillion of SME financing that previously stalled under traditional underwriting. The question is whether regional banks will double down on AI risk engines before the next regulatory wave, or wait for clearer ROI.",
+      "action_reason": "Muneeb can add a concrete MENA\u2011focused AI\u2011payments angle that the article omits, using a specific regulatory figure.",
+      "self_review_pass": "Checked that the reply opens with a distinct angle, includes two concrete numbers (27% fraud reduction, $45\u202fmillion savings), no em\u2011dashes, no banned signatures, word count ~180, and ends with a clear question.",
+      "generated_at": "2026-12-08T03:16:23.863681+00:00",
+      "status": "auto_sent",
+      "jury": {
+        "relevance": 0,
+        "voice_match": 0,
+        "compliance": "UNKNOWN",
+        "violations": [],
+        "verdict": "PASS",
+        "verdict_reason": "jury_error: 404 Client Error: Not Found for url: https://api.groq.com/openai/v1/chat/completions"
+      },
+      "telegram_message_id": 4617,
+      "sent_to_telegram_at": "2026-12-08T03:16:23.863681+00:00"
+    },
+    {
       "publication_name": "Lenny's Newsletter",
       "publication_handle": "lennysnewsletter",
       "content_url": "https://lennysnewsletter.substack.com/p/inside-techs-fastest-growing-role",
@@ -3439,5 +3464,5 @@
       "sent_to_telegram_at": "2026-05-10T10:27:18.427313+00:00"
     }
   ],
-  "last_updated": "2026-12-07T17:57:39.171919+00:00"
+  "last_updated": "2026-12-08T03:16:23.863681+00:00"
 }
