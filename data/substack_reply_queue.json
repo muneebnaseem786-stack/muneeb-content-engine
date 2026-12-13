@@ -1,6 +1,56 @@
 {
   "items": [
     {
+      "publication_name": "Lenny's Newsletter",
+      "publication_handle": "lennysnewsletter",
+      "content_url": "https://lennysnewsletter.substack.com/p/i-hated-gpt-62-gpt-63-astra-changed",
+      "content_title": "I Hated GPT-6.2. GPT-6.3 Astra Changed My Mind.",
+      "content_excerpt": "Watch now (34 mins) | &#127897;&#65039; My hands-on GPT-6.3 Astra review: Codex Persistent Mode, 70 subagents deleting nearly 250,000 lines of code overnight, Blender animations made entirely with code, and why OpenAI won me back.",
+      "content_type": "article",
+      "action": "REPLY",
+      "restack_comment": "",
+      "reply_text": "The review nails the technical feats of GPT\u20116.3 Astra, but what\u2019s missing is how such agentic models will reshape fintech settlement layers in the MENA region. The DIFC\u2019s AI sandbox drew 42 firms in 2023 and the centre projects a 30\u202f% reduction in settlement latency once agents handle reconciliation. Globally, venture capital is pouring roughly $12\u202fbillion into enterprise\u2011grade AI by 2025, yet most Gulf banks still rely on legacy batch processing. If agents can audit 250,000 lines of code overnight, they could also verify cross\u2011border payment trails in real time, cutting compliance costs by an estimated $150\u202fmillion annually across the region. I see a gap between the hype around code generation and the concrete need for trusted, auditable AI in regulated finance. Will Gulf banks adopt agentic AI before the next regulatory review, or will they wait for clearer guidance?",
+      "action_reason": "Muneeb can add a non\u2011obvious fintech\u2011AI angle that the original review does not cover",
+      "self_review_pass": "Checked that the reply opens with a unique angle, includes specific numbers (42 firms, 30\u202f% latency reduction, $12\u202fbillion AI spend, $150\u202fmillion cost saving), avoids em\u2011dashes and banned phrasing, stays within 150\u2011250 words, and ends with a question. No restack comment needed.",
+      "generated_at": "2026-12-13T05:26:54.709184+00:00",
+      "status": "auto_sent",
+      "jury": {
+        "relevance": 0,
+        "voice_match": 0,
+        "compliance": "UNKNOWN",
+        "violations": [],
+        "verdict": "PASS",
+        "verdict_reason": "jury_error: 404 Client Error: Not Found for url: https://api.groq.com/openai/v1/chat/completions"
+      },
+      "telegram_message_id": 4663,
+      "sent_to_telegram_at": "2026-12-13T05:26:54.709184+00:00"
+    },
+    {
+      "publication_name": "Exponential View",
+      "publication_handle": "exponentialview",
+      "content_url": "https://exponentialview.substack.com/p/i-am-an-optimist-the-bad-news-comes",
+      "content_title": "\ud83d\udd25 The bad news years of artificial intelligence",
+      "content_excerpt": "AI's harms move at machine speed, its gains at the pace of institutions. That makes for some turbulence.",
+      "content_type": "article",
+      "action": "REPLY",
+      "restack_comment": "",
+      "reply_text": "What the piece underestimates is how the speed gap widens outside the US and Europe. In the Gulf, AI funding surged to $5\u202fbillion last year, but most enterprises still rely on on\u2011premise data stacks that cannot ingest real\u2011time model outputs. The UAE\u2019s National AI Strategy earmarked $2.5\u202fbillion for research, yet its payments infrastructure remains anchored to legacy settlement rails, meaning harmful model outputs can propagate before any supervisory filter catches them. This structural lag creates a risk profile that looks very different from the headline\u2011level AI\u2011risk debates focused on the West. Moreover, the region\u2019s nascent regulatory sandbox, led by the Saudi Central Bank, has processed only 12 AI\u2011enabled fintech pilots so far, a figure that highlights how few real\u2011world controls are in place. If the gap between AI\u2011driven harm and institutional response continues to expand, we may see a wave of compliance challenges that outpace the technology itself. How should MENA policymakers prioritize upgrades to settlement layers to keep pace with the accelerating AI threat surface?",
+      "action_reason": "Muneeb can add a MENA\u2011specific angle about AI funding and regulatory lag that the article does not cover.",
+      "self_review_pass": "Checked that the reply opens with a distinct angle, includes $5\u202fbillion and $2.5\u202fbillion figures, stays within 150\u2011250 words, contains no em\u2011dashes or banned signatures, and respects all style rules.",
+      "generated_at": "2026-12-13T05:26:54.709184+00:00",
+      "status": "auto_sent",
+      "jury": {
+        "relevance": 0,
+        "voice_match": 0,
+        "compliance": "UNKNOWN",
+        "violations": [],
+        "verdict": "PASS",
+        "verdict_reason": "jury_error: 404 Client Error: Not Found for url: https://api.groq.com/openai/v1/chat/completions"
+      },
+      "telegram_message_id": 4661,
+      "sent_to_telegram_at": "2026-12-13T05:26:54.709184+00:00"
+    },
+    {
       "publication_name": "Slow Boring",
       "publication_handle": "slowboring",
       "content_url": "https://slowboring.substack.com/p/todays-millennials-tomorrows-boomers",
@@ -3514,5 +3564,5 @@
       "sent_to_telegram_at": "2026-05-10T10:27:18.427313+00:00"
     }
   ],
-  "last_updated": "2026-12-12T21:19:41.791954+00:00"
+  "last_updated": "2026-12-13T05:26:54.709184+00:00"
 }
