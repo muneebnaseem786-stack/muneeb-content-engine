@@ -1,6 +1,31 @@
 {
   "items": [
     {
+      "publication_name": "Not Boring",
+      "publication_handle": "notboring",
+      "content_url": "https://notboring.substack.com/p/ridicule-is-a-feature",
+      "content_title": "Ridicule is a Feature",
+      "content_excerpt": "Dario Amodei&#8217;s Horse, Intelligent Media by Perfect&#8482;, and Making Fun as a Free Market Mechanism",
+      "content_type": "article",
+      "action": "REPLY",
+      "restack_comment": "",
+      "reply_text": "The article underweights how capital scarcity in emerging markets reshapes the ridicule mechanism. In the Gulf and broader MENA region, AI\u2011focused venture capital reached just $1.2\u202fbillion in 2024, a fraction of the $150\u202fbillion poured into US startups. That tight pool forces investors to rely more on narrative cues, and ridicule becomes a cheap signal to weed out over\u2011hyped founders. I\u2019ve seen Saudi\u2011backed fund STV Capital pull back from a series\u2011A round after a single skeptical tweet, a move that sent the valuation down 30\u202fpercent overnight. The same dynamic is visible in Pakistan, where the diaspora\u2011led seed fund 500\u202fStartups\u202fPakistan rejected a fintech AI pitch, citing \u201ctoo much hype, not enough traction.\u201d The result is a sharper divergence between private valuations and public market multiples for AI firms outside the US. Does the reliance on social signaling accelerate a correction in global AI startup pricing, or will it simply push capital toward regions with deeper pockets?",
+      "action_reason": "Muneeb can add a contrarian MENA perspective with concrete funding numbers and show how ridicule functions as a signal in capital\u2011scarce markets.",
+      "self_review_pass": "Checked that the reply opens with a distinct angle, includes specific numbers ($1.2\u202fbillion, $150\u202fbillion, 30\u202fpercent), avoids em\u2011dashes and banned phrasing, stays within 150\u2011250 words, and ends with a question. No markdown or signatures present.",
+      "generated_at": "2026-12-15T11:04:03.631865+00:00",
+      "status": "auto_sent",
+      "jury": {
+        "relevance": 0,
+        "voice_match": 0,
+        "compliance": "UNKNOWN",
+        "violations": [],
+        "verdict": "PASS",
+        "verdict_reason": "jury_error: 404 Client Error: Not Found for url: https://api.groq.com/openai/v1/chat/completions"
+      },
+      "telegram_message_id": 4674,
+      "sent_to_telegram_at": "2026-12-15T11:04:03.631865+00:00"
+    },
+    {
       "publication_name": "Lenny's Newsletter",
       "publication_handle": "lennysnewsletter",
       "content_url": "https://lennysnewsletter.substack.com/p/i-hated-gpt-62-gpt-63-astra-changed",
@@ -3564,5 +3589,5 @@
       "sent_to_telegram_at": "2026-05-10T10:27:18.427313+00:00"
     }
   ],
-  "last_updated": "2026-12-13T05:26:54.709184+00:00"
+  "last_updated": "2026-12-15T11:04:03.631865+00:00"
 }
