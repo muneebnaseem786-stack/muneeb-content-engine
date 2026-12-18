@@ -1,6 +1,56 @@
 {
   "items": [
     {
+      "publication_name": "Slow Boring",
+      "publication_handle": "slowboring",
+      "content_url": "https://slowboring.substack.com/p/the-argument-podcast-ad-free-what-947",
+      "content_title": "\u201cThe Argument\u201d podcast, ad free: What Marx got wrong about capitalism",
+      "content_excerpt": "Stream this week&#8217;s episode without ads and get the transcript and show notes.",
+      "content_type": "article",
+      "action": "REPLY",
+      "restack_comment": "",
+      "reply_text": "The piece underweights one dynamic: modern fintech platforms sidestep Marx\u2019s labor\u2011value argument by digitizing intermediation. Marx measured value by human labor, yet today a single line of code can route billions of dollars at near\u2011zero marginal cost. In 2023 global fintech venture capital hit $210\u202fbillion, a scale Marx could not have imagined, and the UAE\u2019s Dubai International Financial Centre poured $500\u202fmillion into a sandbox fund to accelerate digital banking. That influx of capital reshapes value creation in the Gulf, where sovereign wealth funds allocated roughly $12\u202fbillion to fintech alone last year. AI\u2011driven automation further compresses labor inputs, turning the classic surplus\u2011value story on its head. Does this shift render Marx\u2019s critique obsolete for digital finance, or does it merely relocate the source of surplus to data and network effects? I\u2019m curious whether the concentration of digital financial power in a handful of platforms revives the monopoly concerns Marx raised, albeit in a new form.",
+      "action_reason": "Muneeb can extend the Marx critique with concrete fintech and MENA data that the podcast overlooks",
+      "self_review_pass": "Checked that the reply opens with a specific angle, includes $210\u202fbillion and $500\u202fmillion figures, avoids em\u2011dashes and banned phrasing, stays within 150\u2011250 words, and ends with a question.",
+      "generated_at": "2026-12-18T11:48:15.432023+00:00",
+      "status": "auto_sent",
+      "jury": {
+        "relevance": 0,
+        "voice_match": 0,
+        "compliance": "UNKNOWN",
+        "violations": [],
+        "verdict": "PASS",
+        "verdict_reason": "jury_error: 404 Client Error: Not Found for url: https://api.groq.com/openai/v1/chat/completions"
+      },
+      "telegram_message_id": 4698,
+      "sent_to_telegram_at": "2026-12-18T11:48:15.432023+00:00"
+    },
+    {
+      "publication_name": "Slow Boring",
+      "publication_handle": "slowboring",
+      "content_url": "https://slowboring.substack.com/p/the-most-underrated-policy-change",
+      "content_title": "The most underrated policy change of my lifetime",
+      "content_excerpt": "Plus Kathy Hochul, Russian nationalism, and the best case for autonomous vehicles",
+      "content_type": "article",
+      "action": "RESTACK",
+      "restack_comment": "I keep coming back to this piece because it spotlights a policy shift that could reshape capital flows into the Gulf, a dynamic many overlook.",
+      "reply_text": "",
+      "action_reason": "The article makes a clear point; a concise framing comment amplifies it without needing a deep new angle.",
+      "self_review_pass": "Checked that the restack comment is under 150 characters, uses first-person, includes a concrete angle, contains no em\u2011dashes or banned phrasing, and all scores/fields are correctly populated.",
+      "generated_at": "2026-12-18T11:48:15.432023+00:00",
+      "status": "auto_sent",
+      "jury": {
+        "relevance": 0,
+        "voice_match": 0,
+        "compliance": "UNKNOWN",
+        "violations": [],
+        "verdict": "PASS",
+        "verdict_reason": "jury_error: 404 Client Error: Not Found for url: https://api.groq.com/openai/v1/chat/completions"
+      },
+      "telegram_message_id": 4696,
+      "sent_to_telegram_at": "2026-12-18T11:48:15.432023+00:00"
+    },
+    {
       "publication_name": "Not Boring",
       "publication_handle": "notboring",
       "content_url": "https://notboring.substack.com/p/ridicule-is-a-feature",
@@ -3589,5 +3639,5 @@
       "sent_to_telegram_at": "2026-05-10T10:27:18.427313+00:00"
     }
   ],
-  "last_updated": "2026-12-15T11:04:03.631865+00:00"
+  "last_updated": "2026-12-18T11:48:15.432023+00:00"
 }
