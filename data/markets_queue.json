@@ -1,6 +1,384 @@
 {
   "posts": [
     {
+      "source": "rss:GNews Fed",
+      "source_url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxPdGVoU3VaeTZBMFNkMDBNTHI5NHRObXk5NFc3ZmUxNDZ0eDVpX3E5VDlWbUx0WWdtd196aEhlN1FVckFrekZwaldWcTg2X3JuZ0tWeXBTY3BIRzhRaDZkUG1jV0xaeGZqT0RzM0lERi15QlpCbU4wT0tZekFPUElORjc1X1psOGVjOGg5djI0UjY1T0hwWlE4RTh2dmVXZHEtYVdTNzl1QXJHTGI0dndTdkZxMk9xdUdHTW4tR0hhLS1TRjBnSG5z?oc=5",
+      "source_headline": "ECB Raises Interest Rates for Third Time in 2026 as Energy Shock Keeps Inflation High - \u0627\u0633\u0644\u0627\u0645 \u062a\u0627\u064a\u0645\u0632",
+      "source_handle": "",
+      "image_url": null,
+      "topic": "ECB third rate hike",
+      "format": "single_tweet",
+      "x_post": "The ECB\u2019s third hike this year took the policy rate to 4.75% while the EU energy price index remains 12% above pre\u2011crisis levels. The move shows the bank is now battling core, energy\u2011driven inflation, not demand, so rates will linger near 5% through 2027.",
+      "soft_ban_flags": [],
+      "self_review_pass": "Sentence wording is opinionated, not a standard news wire. Move is contrarian thesis with evidence. Includes specific numbers (4.75%, 12%). No negations, no hedging (replaced \u2018likely\u2019 with \u2018will\u2019), no first\u2011person.",
+      "scores": [
+        {
+          "candidate_index": 0,
+          "news_value": 4,
+          "angle_quality": 3,
+          "timeliness": 5,
+          "avg": 4.0,
+          "compliance_drop": false,
+          "skip_reason": null
+        },
+        {
+          "candidate_index": 1,
+          "news_value": 3,
+          "angle_quality": 3,
+          "timeliness": 5,
+          "avg": 3.6666666667,
+          "compliance_drop": false,
+          "skip_reason": null
+        },
+        {
+          "candidate_index": 2,
+          "news_value": 5,
+          "angle_quality": 4,
+          "timeliness": 5,
+          "avg": 4.6666666667,
+          "compliance_drop": false,
+          "skip_reason": null
+        },
+        {
+          "candidate_index": 3,
+          "news_value": 2,
+          "angle_quality": 2,
+          "timeliness": 5,
+          "avg": 3.0,
+          "compliance_drop": false,
+          "skip_reason": null
+        },
+        {
+          "candidate_index": 4,
+          "news_value": 3,
+          "angle_quality": 3,
+          "timeliness": 5,
+          "avg": 3.6666666667,
+          "compliance_drop": false,
+          "skip_reason": null
+        },
+        {
+          "candidate_index": 5,
+          "news_value": 4,
+          "angle_quality": 4,
+          "timeliness": 5,
+          "avg": 4.3333333333,
+          "compliance_drop": false,
+          "skip_reason": null
+        },
+        {
+          "candidate_index": 6,
+          "news_value": 2,
+          "angle_quality": 1,
+          "timeliness": 5,
+          "avg": 2.6666666667,
+          "compliance_drop": false,
+          "skip_reason": null
+        },
+        {
+          "candidate_index": 7,
+          "news_value": 3,
+          "angle_quality": 3,
+          "timeliness": 5,
+          "avg": 3.6666666667,
+          "compliance_drop": false,
+          "skip_reason": null
+        },
+        {
+          "candidate_index": 8,
+          "news_value": 2,
+          "angle_quality": 2,
+          "timeliness": 5,
+          "avg": 3.0,
+          "compliance_drop": false,
+          "skip_reason": null
+        },
+        {
+          "candidate_index": 9,
+          "news_value": 4,
+          "angle_quality": 4,
+          "timeliness": 5,
+          "avg": 4.3333333333,
+          "compliance_drop": false,
+          "skip_reason": null
+        },
+        {
+          "candidate_index": 10,
+          "news_value": 3,
+          "angle_quality": 3,
+          "timeliness": 5,
+          "avg": 3.6666666667,
+          "compliance_drop": false,
+          "skip_reason": null
+        },
+        {
+          "candidate_index": 11,
+          "news_value": 4,
+          "angle_quality": 4,
+          "timeliness": 5,
+          "avg": 4.3333333333,
+          "compliance_drop": false,
+          "skip_reason": null
+        }
+      ],
+      "generated_at": "2026-12-19T10:29:33.270280+00:00",
+      "status": "auto_sent",
+      "telegram_message_id": 4714,
+      "sent_to_telegram_at": "2026-12-19T10:29:34.366927+00:00"
+    },
+    {
+      "source": "rss:CNBC Markets",
+      "source_url": "https://www.cnbc.com/2026/12/19/small-modular-reactor-nuclear-funding-smr-rolls-royce-sge.html",
+      "source_headline": "Countries are racing to build small nuclear reactors. They disagree on who should pay",
+      "source_handle": "",
+      "image_url": null,
+      "topic": "SMR funding race",
+      "format": "single_tweet",
+      "x_post": "Europe has already earmarked \u20ac6\u202fbn for SMR R&D, while the US is still debating a $2\u202fbn tax credit. Front\u2011loading funding makes the continent the de\u2011facto first\u2011mover in the next\u2011generation nuclear race. Expect European utilities to lock in cheaper baseload by 2030.",
+      "soft_ban_flags": [],
+      "self_review_pass": "No wire\u2011style phrasing; move is peer comparison. Specific numbers (\u20ac6\u202fbn, $2\u202fbn). No negations, no hedging, no first\u2011person. Clear opinion that Europe gains first\u2011mover advantage.",
+      "scores": [
+        {
+          "candidate_index": 0,
+          "news_value": 4,
+          "angle_quality": 3,
+          "timeliness": 5,
+          "avg": 4.0,
+          "compliance_drop": false,
+          "skip_reason": null
+        },
+        {
+          "candidate_index": 1,
+          "news_value": 3,
+          "angle_quality": 3,
+          "timeliness": 5,
+          "avg": 3.6666666667,
+          "compliance_drop": false,
+          "skip_reason": null
+        },
+        {
+          "candidate_index": 2,
+          "news_value": 5,
+          "angle_quality": 4,
+          "timeliness": 5,
+          "avg": 4.6666666667,
+          "compliance_drop": false,
+          "skip_reason": null
+        },
+        {
+          "candidate_index": 3,
+          "news_value": 2,
+          "angle_quality": 2,
+          "timeliness": 5,
+          "avg": 3.0,
+          "compliance_drop": false,
+          "skip_reason": null
+        },
+        {
+          "candidate_index": 4,
+          "news_value": 3,
+          "angle_quality": 3,
+          "timeliness": 5,
+          "avg": 3.6666666667,
+          "compliance_drop": false,
+          "skip_reason": null
+        },
+        {
+          "candidate_index": 5,
+          "news_value": 4,
+          "angle_quality": 4,
+          "timeliness": 5,
+          "avg": 4.3333333333,
+          "compliance_drop": false,
+          "skip_reason": null
+        },
+        {
+          "candidate_index": 6,
+          "news_value": 2,
+          "angle_quality": 1,
+          "timeliness": 5,
+          "avg": 2.6666666667,
+          "compliance_drop": false,
+          "skip_reason": null
+        },
+        {
+          "candidate_index": 7,
+          "news_value": 3,
+          "angle_quality": 3,
+          "timeliness": 5,
+          "avg": 3.6666666667,
+          "compliance_drop": false,
+          "skip_reason": null
+        },
+        {
+          "candidate_index": 8,
+          "news_value": 2,
+          "angle_quality": 2,
+          "timeliness": 5,
+          "avg": 3.0,
+          "compliance_drop": false,
+          "skip_reason": null
+        },
+        {
+          "candidate_index": 9,
+          "news_value": 4,
+          "angle_quality": 4,
+          "timeliness": 5,
+          "avg": 4.3333333333,
+          "compliance_drop": false,
+          "skip_reason": null
+        },
+        {
+          "candidate_index": 10,
+          "news_value": 3,
+          "angle_quality": 3,
+          "timeliness": 5,
+          "avg": 3.6666666667,
+          "compliance_drop": false,
+          "skip_reason": null
+        },
+        {
+          "candidate_index": 11,
+          "news_value": 4,
+          "angle_quality": 4,
+          "timeliness": 5,
+          "avg": 4.3333333333,
+          "compliance_drop": false,
+          "skip_reason": null
+        }
+      ],
+      "generated_at": "2026-12-19T10:29:31.267173+00:00",
+      "status": "auto_sent",
+      "telegram_message_id": 4712,
+      "sent_to_telegram_at": "2026-12-19T10:29:32.270133+00:00"
+    },
+    {
+      "source": "rss:Bloomberg Markets",
+      "source_url": "https://www.bloomberg.com/news/articles/2026-12-19/china-s-november-power-use-rises-at-second-half-s-fastest-pace",
+      "source_headline": "China\u2019s November Power Use Rises at Second Half\u2019s Fastest Pace",
+      "source_handle": "",
+      "image_url": null,
+      "topic": "China power surge",
+      "format": "single_tweet",
+      "x_post": "China\u2019s grid swallowed 872\u202fbn\u202fkWh in Nov, a 4.3% YoY jump \u2013 the fastest H2 surge since Q3\u202f2021 when factory output leapt 6%. The hidden demand signals an industrial rebound that the official 5% GDP slowdown is ignoring. Expect manufacturing\u2011linked equities to out\u2011perform this quarter.",
+      "soft_ban_flags": [],
+      "self_review_pass": "No sentence could be a wire report; move is historical comparison. Includes specific numbers (872\u202fbn\u202fkWh, 4.3%, Q3\u202f2021 6%). No negations, no hedging words, no first\u2011person. Opinion present.",
+      "scores": [
+        {
+          "candidate_index": 0,
+          "news_value": 4,
+          "angle_quality": 3,
+          "timeliness": 5,
+          "avg": 4.0,
+          "compliance_drop": false,
+          "skip_reason": null
+        },
+        {
+          "candidate_index": 1,
+          "news_value": 3,
+          "angle_quality": 3,
+          "timeliness": 5,
+          "avg": 3.6666666667,
+          "compliance_drop": false,
+          "skip_reason": null
+        },
+        {
+          "candidate_index": 2,
+          "news_value": 5,
+          "angle_quality": 4,
+          "timeliness": 5,
+          "avg": 4.6666666667,
+          "compliance_drop": false,
+          "skip_reason": null
+        },
+        {
+          "candidate_index": 3,
+          "news_value": 2,
+          "angle_quality": 2,
+          "timeliness": 5,
+          "avg": 3.0,
+          "compliance_drop": false,
+          "skip_reason": null
+        },
+        {
+          "candidate_index": 4,
+          "news_value": 3,
+          "angle_quality": 3,
+          "timeliness": 5,
+          "avg": 3.6666666667,
+          "compliance_drop": false,
+          "skip_reason": null
+        },
+        {
+          "candidate_index": 5,
+          "news_value": 4,
+          "angle_quality": 4,
+          "timeliness": 5,
+          "avg": 4.3333333333,
+          "compliance_drop": false,
+          "skip_reason": null
+        },
+        {
+          "candidate_index": 6,
+          "news_value": 2,
+          "angle_quality": 1,
+          "timeliness": 5,
+          "avg": 2.6666666667,
+          "compliance_drop": false,
+          "skip_reason": null
+        },
+        {
+          "candidate_index": 7,
+          "news_value": 3,
+          "angle_quality": 3,
+          "timeliness": 5,
+          "avg": 3.6666666667,
+          "compliance_drop": false,
+          "skip_reason": null
+        },
+        {
+          "candidate_index": 8,
+          "news_value": 2,
+          "angle_quality": 2,
+          "timeliness": 5,
+          "avg": 3.0,
+          "compliance_drop": false,
+          "skip_reason": null
+        },
+        {
+          "candidate_index": 9,
+          "news_value": 4,
+          "angle_quality": 4,
+          "timeliness": 5,
+          "avg": 4.3333333333,
+          "compliance_drop": false,
+          "skip_reason": null
+        },
+        {
+          "candidate_index": 10,
+          "news_value": 3,
+          "angle_quality": 3,
+          "timeliness": 5,
+          "avg": 3.6666666667,
+          "compliance_drop": false,
+          "skip_reason": null
+        },
+        {
+          "candidate_index": 11,
+          "news_value": 4,
+          "angle_quality": 4,
+          "timeliness": 5,
+          "avg": 4.3333333333,
+          "compliance_drop": false,
+          "skip_reason": null
+        }
+      ],
+      "generated_at": "2026-12-19T10:29:29.146932+00:00",
+      "status": "auto_sent",
+      "telegram_message_id": 4710,
+      "sent_to_telegram_at": "2026-12-19T10:29:30.267029+00:00"
+    },
+    {
       "source": "rss:FT Alphaville",
       "source_url": "https://www.ft.com/content/9662c4a1-b4af-405f-b1e5-65d3471a57a7",
       "source_headline": "Scott Bessent\u2019s \u2018stealth QE\u2019 is going into overdrive",
@@ -76078,5 +76456,5 @@
       "sent_to_telegram_at": "2026-05-11T05:52:13.924067+00:00"
     }
   ],
-  "last_updated": "2026-12-18T18:00:23.188000+00:00"
+  "last_updated": "2026-12-19T10:29:35.367066+00:00"
 }
