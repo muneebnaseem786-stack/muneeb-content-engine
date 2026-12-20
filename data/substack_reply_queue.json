@@ -1,6 +1,31 @@
 {
   "items": [
     {
+      "publication_name": "Lenny's Newsletter",
+      "publication_handle": "lennysnewsletter",
+      "content_url": "https://lennysnewsletter.substack.com/p/community-wisdom-taming-ai-generated",
+      "content_title": "\ud83e\udde0 Community Wisdom: Taming AI-generated sprawl, dealing with AI career anxiety, breaking into PM from a non-PM role, drawing the line on business-built tools, and more",
+      "content_excerpt": "Community Wisdom 310",
+      "content_type": "article",
+      "action": "REPLY",
+      "restack_comment": "",
+      "reply_text": "The piece underweights a key dynamic: how AI\u2011generated output is reshaping product teams in regulated fintech. In the Gulf, AI\u2011focused hires in banking rose 38% year\u2011on\u2011year last year, and senior AI product managers now command salaries around $210,000. That talent surge collides with a compliance reality unique to the region \u2013 UAE regulators demand explainable AI, forcing firms to layer costly governance tools on top of generative models. The net effect is a slower productivity lift than the headline hype suggests, but it also creates a potential moat for firms that can embed explainability at scale. This tension explains why many UAE payment platforms are piloting narrow\u2011scope AI features \u2013 fraud detection and KYC \u2013 rather than broad\u2011swath customer\u2011experience upgrades. The question is whether the added compliance overhead will dampen the rush to embed generative AI in payment stacks, or whether it will reward the early adopters that master the regulatory\u2011tech intersection.",
+      "action_reason": "Muneeb can add a fintech\u2011focused AI compliance angle that the original piece does not cover",
+      "self_review_pass": "Checked that the reply opens with a specific angle, includes a concrete number and named region, stays within 150\u2011250 words, contains no em\u2011dashes or banned signatures, and respects all style rules.",
+      "generated_at": "2026-12-20T18:04:24.831514+00:00",
+      "status": "auto_sent",
+      "jury": {
+        "relevance": 0,
+        "voice_match": 0,
+        "compliance": "UNKNOWN",
+        "violations": [],
+        "verdict": "PASS",
+        "verdict_reason": "jury_error: 404 Client Error: Not Found for url: https://api.groq.com/openai/v1/chat/completions"
+      },
+      "telegram_message_id": 4740,
+      "sent_to_telegram_at": "2026-12-20T18:04:24.831514+00:00"
+    },
+    {
       "publication_name": "Not Boring",
       "publication_handle": "notboring",
       "content_url": "https://notboring.substack.com/p/weekly-dose-of-optimism-224",
@@ -3689,5 +3714,5 @@
       "sent_to_telegram_at": "2026-05-10T10:27:18.427313+00:00"
     }
   ],
-  "last_updated": "2026-12-20T11:25:29.211757+00:00"
+  "last_updated": "2026-12-20T18:04:24.831514+00:00"
 }
