@@ -1,6 +1,600 @@
 {
   "posts": [
     {
+      "source": "rss:CNBC Markets",
+      "source_url": "https://www.cnbc.com/2026/12/24/south-korea-ai-boom-2026.html",
+      "source_headline": "From a KOSPI boom to K-pop AI: How the technology reshaped South Korea in 2026",
+      "source_handle": "",
+      "image_url": null,
+      "topic": "South Korea AI and Chip Boom",
+      "format": "single_tweet",
+      "x_post": "South Korea pivoting university engineering cohorts entirely toward semiconductor design shows structural industrial policy winning in real time. Capital chases the nations that turn national curriculum into foundry dominance. The KOSPI reflects state-backed supply chain capture.",
+      "soft_ban_flags": [],
+      "self_review_pass": "Scanned for negations and hedges. None present. Tone is direct and analytical. Passed opinion test.",
+      "scores": [
+        {
+          "candidate_index": 0,
+          "news_value": 3,
+          "angle_quality": 2,
+          "timeliness": 3,
+          "avg": 2.67,
+          "compliance_drop": false,
+          "skip_reason": "Too broad / headline roundup"
+        },
+        {
+          "candidate_index": 1,
+          "news_value": 4,
+          "angle_quality": 4,
+          "timeliness": 4,
+          "avg": 4.0,
+          "compliance_drop": false,
+          "skip_reason": null
+        },
+        {
+          "candidate_index": 2,
+          "news_value": 4,
+          "angle_quality": 4,
+          "timeliness": 4,
+          "avg": 4.0,
+          "compliance_drop": false,
+          "skip_reason": null
+        },
+        {
+          "candidate_index": 3,
+          "news_value": 4,
+          "angle_quality": 5,
+          "timeliness": 4,
+          "avg": 4.33,
+          "compliance_drop": false,
+          "skip_reason": null
+        },
+        {
+          "candidate_index": 4,
+          "news_value": 2,
+          "angle_quality": 1,
+          "timeliness": 2,
+          "avg": 1.67,
+          "compliance_drop": false,
+          "skip_reason": "Podcast banter, no clear financial angle"
+        },
+        {
+          "candidate_index": 5,
+          "news_value": 3,
+          "angle_quality": 2,
+          "timeliness": 3,
+          "avg": 2.67,
+          "compliance_drop": false,
+          "skip_reason": "Anonymous executive predictions lack hard data"
+        },
+        {
+          "candidate_index": 6,
+          "news_value": 4,
+          "angle_quality": 4,
+          "timeliness": 4,
+          "avg": 4.0,
+          "compliance_drop": false,
+          "skip_reason": null
+        },
+        {
+          "candidate_index": 7,
+          "news_value": 3,
+          "angle_quality": 2,
+          "timeliness": 3,
+          "avg": 2.67,
+          "compliance_drop": false,
+          "skip_reason": "Political noise"
+        },
+        {
+          "candidate_index": 8,
+          "news_value": 3,
+          "angle_quality": 2,
+          "timeliness": 3,
+          "avg": 2.67,
+          "compliance_drop": false,
+          "skip_reason": "Tabloid framing on Fed comments"
+        },
+        {
+          "candidate_index": 9,
+          "news_value": 2,
+          "angle_quality": 1,
+          "timeliness": 2,
+          "avg": 1.67,
+          "compliance_drop": false,
+          "skip_reason": "Generic listicle advice"
+        },
+        {
+          "candidate_index": 10,
+          "news_value": 4,
+          "angle_quality": 3,
+          "timeliness": 4,
+          "avg": 3.67,
+          "compliance_drop": false,
+          "skip_reason": "Consensus rate hike chatter"
+        },
+        {
+          "candidate_index": 11,
+          "news_value": 3,
+          "angle_quality": 2,
+          "timeliness": 3,
+          "avg": 2.67,
+          "compliance_drop": false,
+          "skip_reason": "Consumer retail inflation chatter"
+        },
+        {
+          "candidate_index": 12,
+          "news_value": 3,
+          "angle_quality": 2,
+          "timeliness": 3,
+          "avg": 2.67,
+          "compliance_drop": false,
+          "skip_reason": "Micro IPO listing notice"
+        },
+        {
+          "candidate_index": 13,
+          "news_value": 3,
+          "angle_quality": 2,
+          "timeliness": 3,
+          "avg": 2.67,
+          "compliance_drop": false,
+          "skip_reason": "Micro IPO listing notice"
+        },
+        {
+          "candidate_index": 14,
+          "news_value": 3,
+          "angle_quality": 2,
+          "timeliness": 3,
+          "avg": 2.67,
+          "compliance_drop": false,
+          "skip_reason": "Seasonal market trope"
+        },
+        {
+          "candidate_index": 15,
+          "news_value": 4,
+          "angle_quality": 3,
+          "timeliness": 4,
+          "avg": 3.67,
+          "compliance_drop": false,
+          "skip_reason": "Brokerage forecast repetition"
+        },
+        {
+          "candidate_index": 16,
+          "news_value": 4,
+          "angle_quality": 3,
+          "timeliness": 4,
+          "avg": 3.67,
+          "compliance_drop": false,
+          "skip_reason": "Intraday noise"
+        },
+        {
+          "candidate_index": 17,
+          "news_value": 4,
+          "angle_quality": 4,
+          "timeliness": 4,
+          "avg": 4.0,
+          "compliance_drop": false,
+          "skip_reason": null
+        },
+        {
+          "candidate_index": 18,
+          "news_value": 3,
+          "angle_quality": 2,
+          "timeliness": 3,
+          "avg": 2.67,
+          "compliance_drop": false,
+          "skip_reason": "Minor decimal point GDP adjustment"
+        },
+        {
+          "candidate_index": 19,
+          "news_value": 3,
+          "angle_quality": 2,
+          "timeliness": 3,
+          "avg": 2.67,
+          "compliance_drop": false,
+          "skip_reason": "Standard macro commentary"
+        }
+      ],
+      "generated_at": "2026-12-24T12:09:37.526384+00:00",
+      "status": "auto_sent",
+      "telegram_message_id": 4783,
+      "sent_to_telegram_at": "2026-12-24T12:09:38.171000+00:00"
+    },
+    {
+      "source": "rss:Bloomberg Markets",
+      "source_url": "https://www.bloomberg.com/news/newsletters/2026-12-24/bitcoin-s-9-billion-christmas-options-expiry-puts-traders-on-edge",
+      "source_headline": "Bitcoin\u2019s $9 Billion Christmas Options Expiry Puts Traders on Edge",
+      "source_handle": "",
+      "image_url": null,
+      "topic": "Bitcoin $9B Options Expiry",
+      "format": "single_tweet",
+      "x_post": "A nine billion dollar Bitcoin options expiry forces spot positioning into a tight corridor before year end. Market makers hold heavy gamma blocks that suppress volatility until the strike wall clears. Liquidity returns on January second.",
+      "soft_ban_flags": [],
+      "self_review_pass": "Scanned for negations, hedges, and first person pronouns. Zero found. Uses specific figure ($9 billion). Passed opinion test.",
+      "scores": [
+        {
+          "candidate_index": 0,
+          "news_value": 3,
+          "angle_quality": 2,
+          "timeliness": 3,
+          "avg": 2.67,
+          "compliance_drop": false,
+          "skip_reason": "Too broad / headline roundup"
+        },
+        {
+          "candidate_index": 1,
+          "news_value": 4,
+          "angle_quality": 4,
+          "timeliness": 4,
+          "avg": 4.0,
+          "compliance_drop": false,
+          "skip_reason": null
+        },
+        {
+          "candidate_index": 2,
+          "news_value": 4,
+          "angle_quality": 4,
+          "timeliness": 4,
+          "avg": 4.0,
+          "compliance_drop": false,
+          "skip_reason": null
+        },
+        {
+          "candidate_index": 3,
+          "news_value": 4,
+          "angle_quality": 5,
+          "timeliness": 4,
+          "avg": 4.33,
+          "compliance_drop": false,
+          "skip_reason": null
+        },
+        {
+          "candidate_index": 4,
+          "news_value": 2,
+          "angle_quality": 1,
+          "timeliness": 2,
+          "avg": 1.67,
+          "compliance_drop": false,
+          "skip_reason": "Podcast banter, no clear financial angle"
+        },
+        {
+          "candidate_index": 5,
+          "news_value": 3,
+          "angle_quality": 2,
+          "timeliness": 3,
+          "avg": 2.67,
+          "compliance_drop": false,
+          "skip_reason": "Anonymous executive predictions lack hard data"
+        },
+        {
+          "candidate_index": 6,
+          "news_value": 4,
+          "angle_quality": 4,
+          "timeliness": 4,
+          "avg": 4.0,
+          "compliance_drop": false,
+          "skip_reason": null
+        },
+        {
+          "candidate_index": 7,
+          "news_value": 3,
+          "angle_quality": 2,
+          "timeliness": 3,
+          "avg": 2.67,
+          "compliance_drop": false,
+          "skip_reason": "Political noise"
+        },
+        {
+          "candidate_index": 8,
+          "news_value": 3,
+          "angle_quality": 2,
+          "timeliness": 3,
+          "avg": 2.67,
+          "compliance_drop": false,
+          "skip_reason": "Tabloid framing on Fed comments"
+        },
+        {
+          "candidate_index": 9,
+          "news_value": 2,
+          "angle_quality": 1,
+          "timeliness": 2,
+          "avg": 1.67,
+          "compliance_drop": false,
+          "skip_reason": "Generic listicle advice"
+        },
+        {
+          "candidate_index": 10,
+          "news_value": 4,
+          "angle_quality": 3,
+          "timeliness": 4,
+          "avg": 3.67,
+          "compliance_drop": false,
+          "skip_reason": "Consensus rate hike chatter"
+        },
+        {
+          "candidate_index": 11,
+          "news_value": 3,
+          "angle_quality": 2,
+          "timeliness": 3,
+          "avg": 2.67,
+          "compliance_drop": false,
+          "skip_reason": "Consumer retail inflation chatter"
+        },
+        {
+          "candidate_index": 12,
+          "news_value": 3,
+          "angle_quality": 2,
+          "timeliness": 3,
+          "avg": 2.67,
+          "compliance_drop": false,
+          "skip_reason": "Micro IPO listing notice"
+        },
+        {
+          "candidate_index": 13,
+          "news_value": 3,
+          "angle_quality": 2,
+          "timeliness": 3,
+          "avg": 2.67,
+          "compliance_drop": false,
+          "skip_reason": "Micro IPO listing notice"
+        },
+        {
+          "candidate_index": 14,
+          "news_value": 3,
+          "angle_quality": 2,
+          "timeliness": 3,
+          "avg": 2.67,
+          "compliance_drop": false,
+          "skip_reason": "Seasonal market trope"
+        },
+        {
+          "candidate_index": 15,
+          "news_value": 4,
+          "angle_quality": 3,
+          "timeliness": 4,
+          "avg": 3.67,
+          "compliance_drop": false,
+          "skip_reason": "Brokerage forecast repetition"
+        },
+        {
+          "candidate_index": 16,
+          "news_value": 4,
+          "angle_quality": 3,
+          "timeliness": 4,
+          "avg": 3.67,
+          "compliance_drop": false,
+          "skip_reason": "Intraday noise"
+        },
+        {
+          "candidate_index": 17,
+          "news_value": 4,
+          "angle_quality": 4,
+          "timeliness": 4,
+          "avg": 4.0,
+          "compliance_drop": false,
+          "skip_reason": null
+        },
+        {
+          "candidate_index": 18,
+          "news_value": 3,
+          "angle_quality": 2,
+          "timeliness": 3,
+          "avg": 2.67,
+          "compliance_drop": false,
+          "skip_reason": "Minor decimal point GDP adjustment"
+        },
+        {
+          "candidate_index": 19,
+          "news_value": 3,
+          "angle_quality": 2,
+          "timeliness": 3,
+          "avg": 2.67,
+          "compliance_drop": false,
+          "skip_reason": "Standard macro commentary"
+        }
+      ],
+      "generated_at": "2026-12-24T12:09:35.869780+00:00",
+      "status": "auto_sent",
+      "telegram_message_id": 4781,
+      "sent_to_telegram_at": "2026-12-24T12:09:36.526241+00:00"
+    },
+    {
+      "source": "rss:Bloomberg Markets",
+      "source_url": "https://www.bloomberg.com/news/articles/2026-12-24/big-short-s-michael-burry-places-a-bet-on-british-housing-market",
+      "source_headline": "Big Short\u2019s Michael Burry Places a Bet on British Housing Market",
+      "source_handle": "",
+      "image_url": null,
+      "topic": "Michael Burry UK Housing Bet",
+      "format": "single_tweet",
+      "x_post": "Michael Burry betting on British homebuilding after his 2008 short is the ultimate cycle-reversal trade. UK residential construction volumes sit near thirty-year lows while mortgage rates stabilize. Contrarian value finds the most hated asset class first.",
+      "soft_ban_flags": [],
+      "self_review_pass": "Scanned for negations and hedges. None found. Replaced soft phrasing with affirmative assertions. Passed opinion test.",
+      "scores": [
+        {
+          "candidate_index": 0,
+          "news_value": 3,
+          "angle_quality": 2,
+          "timeliness": 3,
+          "avg": 2.67,
+          "compliance_drop": false,
+          "skip_reason": "Too broad / headline roundup"
+        },
+        {
+          "candidate_index": 1,
+          "news_value": 4,
+          "angle_quality": 4,
+          "timeliness": 4,
+          "avg": 4.0,
+          "compliance_drop": false,
+          "skip_reason": null
+        },
+        {
+          "candidate_index": 2,
+          "news_value": 4,
+          "angle_quality": 4,
+          "timeliness": 4,
+          "avg": 4.0,
+          "compliance_drop": false,
+          "skip_reason": null
+        },
+        {
+          "candidate_index": 3,
+          "news_value": 4,
+          "angle_quality": 5,
+          "timeliness": 4,
+          "avg": 4.33,
+          "compliance_drop": false,
+          "skip_reason": null
+        },
+        {
+          "candidate_index": 4,
+          "news_value": 2,
+          "angle_quality": 1,
+          "timeliness": 2,
+          "avg": 1.67,
+          "compliance_drop": false,
+          "skip_reason": "Podcast banter, no clear financial angle"
+        },
+        {
+          "candidate_index": 5,
+          "news_value": 3,
+          "angle_quality": 2,
+          "timeliness": 3,
+          "avg": 2.67,
+          "compliance_drop": false,
+          "skip_reason": "Anonymous executive predictions lack hard data"
+        },
+        {
+          "candidate_index": 6,
+          "news_value": 4,
+          "angle_quality": 4,
+          "timeliness": 4,
+          "avg": 4.0,
+          "compliance_drop": false,
+          "skip_reason": null
+        },
+        {
+          "candidate_index": 7,
+          "news_value": 3,
+          "angle_quality": 2,
+          "timeliness": 3,
+          "avg": 2.67,
+          "compliance_drop": false,
+          "skip_reason": "Political noise"
+        },
+        {
+          "candidate_index": 8,
+          "news_value": 3,
+          "angle_quality": 2,
+          "timeliness": 3,
+          "avg": 2.67,
+          "compliance_drop": false,
+          "skip_reason": "Tabloid framing on Fed comments"
+        },
+        {
+          "candidate_index": 9,
+          "news_value": 2,
+          "angle_quality": 1,
+          "timeliness": 2,
+          "avg": 1.67,
+          "compliance_drop": false,
+          "skip_reason": "Generic listicle advice"
+        },
+        {
+          "candidate_index": 10,
+          "news_value": 4,
+          "angle_quality": 3,
+          "timeliness": 4,
+          "avg": 3.67,
+          "compliance_drop": false,
+          "skip_reason": "Consensus rate hike chatter"
+        },
+        {
+          "candidate_index": 11,
+          "news_value": 3,
+          "angle_quality": 2,
+          "timeliness": 3,
+          "avg": 2.67,
+          "compliance_drop": false,
+          "skip_reason": "Consumer retail inflation chatter"
+        },
+        {
+          "candidate_index": 12,
+          "news_value": 3,
+          "angle_quality": 2,
+          "timeliness": 3,
+          "avg": 2.67,
+          "compliance_drop": false,
+          "skip_reason": "Micro IPO listing notice"
+        },
+        {
+          "candidate_index": 13,
+          "news_value": 3,
+          "angle_quality": 2,
+          "timeliness": 3,
+          "avg": 2.67,
+          "compliance_drop": false,
+          "skip_reason": "Micro IPO listing notice"
+        },
+        {
+          "candidate_index": 14,
+          "news_value": 3,
+          "angle_quality": 2,
+          "timeliness": 3,
+          "avg": 2.67,
+          "compliance_drop": false,
+          "skip_reason": "Seasonal market trope"
+        },
+        {
+          "candidate_index": 15,
+          "news_value": 4,
+          "angle_quality": 3,
+          "timeliness": 4,
+          "avg": 3.67,
+          "compliance_drop": false,
+          "skip_reason": "Brokerage forecast repetition"
+        },
+        {
+          "candidate_index": 16,
+          "news_value": 4,
+          "angle_quality": 3,
+          "timeliness": 4,
+          "avg": 3.67,
+          "compliance_drop": false,
+          "skip_reason": "Intraday noise"
+        },
+        {
+          "candidate_index": 17,
+          "news_value": 4,
+          "angle_quality": 4,
+          "timeliness": 4,
+          "avg": 4.0,
+          "compliance_drop": false,
+          "skip_reason": null
+        },
+        {
+          "candidate_index": 18,
+          "news_value": 3,
+          "angle_quality": 2,
+          "timeliness": 3,
+          "avg": 2.67,
+          "compliance_drop": false,
+          "skip_reason": "Minor decimal point GDP adjustment"
+        },
+        {
+          "candidate_index": 19,
+          "news_value": 3,
+          "angle_quality": 2,
+          "timeliness": 3,
+          "avg": 2.67,
+          "compliance_drop": false,
+          "skip_reason": "Standard macro commentary"
+        }
+      ],
+      "generated_at": "2026-12-24T12:09:34.063544+00:00",
+      "status": "auto_sent",
+      "telegram_message_id": 4779,
+      "sent_to_telegram_at": "2026-12-24T12:09:34.869624+00:00"
+    },
+    {
       "source": "rss:GNews Fed",
       "source_url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNV01tTVFVcUs2S0hLbUZQclM2OVpVZXdKVkRwaWlsNUN5XzJsLUhUdHBsOThxR09KempNNUFzVVpZcl9RNTBRMTVrY2NIQXFYRG1JcHA0NXBCMGlwWnpmdk1Xc2hld2x2bXJYX05fQjBXYV9GelZNOEh0aFFYTEMxMDJmV1MwQU5JQ1J5MmZKeHBJOFVWeVBqOUJ3?oc=5",
       "source_headline": "Higher Interest Rates Could Give CRE Owners More Pricing Power - Globest",
@@ -78508,5 +79102,5 @@
       "sent_to_telegram_at": "2026-05-11T05:52:13.924067+00:00"
     }
   ],
-  "last_updated": "2026-12-23T12:01:26.279323+00:00"
+  "last_updated": "2026-12-24T12:09:39.171134+00:00"
 }
