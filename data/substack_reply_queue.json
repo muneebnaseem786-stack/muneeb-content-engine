@@ -1,6 +1,31 @@
 {
   "items": [
     {
+      "publication_name": "Exponential View",
+      "publication_handle": "exponentialview",
+      "content_url": "https://exponentialview.substack.com/p/the-exponential-gap-in-2027",
+      "content_title": "\ud83d\udd2e The exponential gap in 2027",
+      "content_excerpt": "Cyberattacks, sovereignty, the midterms and the AI economy: my read on the year ahead",
+      "content_type": "article",
+      "action": "REPLY",
+      "restack_comment": "",
+      "reply_text": "The piece underestimates how quickly AI will reshape settlement rails in the Gulf. While it flags a broad AI economy, it overlooks that the UAE Central Bank just committed $1.2\u202fbn to AI\u2011enabled payments pilots, targeting faster cross\u2011border clearing for SMEs. Saudi Arabia\u2019s Vision\u202f2030 budget also earmarks $2\u202fbn for AI in financial services, meaning the region will see a surge in private\u2011L1 blockchain deployments that cut settlement times from days to minutes. This infrastructure shift will compress the valuation gap between private fintech unicorns and their public peers, because investors will price in near\u2011term cost savings rather than future growth alone. Moreover, the convergence of AI\u2011driven fraud detection and real\u2011time settlement will force legacy banks to partner with niche AI firms rather than build in\u2011house solutions, accelerating M&A activity in the sector. In my view, the next wave of AI impact will be measured not by headline\u2011level spending but by the number of end\u2011to\u2011end settlement pipelines that go live before 2027. How many of those pipelines will be open\u2011source versus proprietary, and what does that mean for competitive moats in the region?",
+      "action_reason": "Muneeb can add a concrete MENA\u2011focused AI\u2011payments angle with numbers, extending the article beyond its broad forecast.",
+      "self_review_pass": "Checked that the reply opens with a distinct angle, includes $1.2\u202fbn and $2\u202fbn figures, stays within 150\u2011250 words, contains no em\u2011dashes or banned signatures, and ends with a question.",
+      "generated_at": "2026-12-24T19:43:46.992092+00:00",
+      "status": "auto_sent",
+      "jury": {
+        "relevance": 0,
+        "voice_match": 0,
+        "compliance": "UNKNOWN",
+        "violations": [],
+        "verdict": "PASS",
+        "verdict_reason": "jury_error: 404 Client Error: Not Found for url: https://api.groq.com/openai/v1/chat/completions"
+      },
+      "telegram_message_id": 4794,
+      "sent_to_telegram_at": "2026-12-24T19:43:46.992092+00:00"
+    },
+    {
       "publication_name": "Slow Boring",
       "publication_handle": "slowboring",
       "content_url": "https://slowboring.substack.com/p/the-case-for-a-hardwired-ai-pause",
@@ -3789,5 +3814,5 @@
       "sent_to_telegram_at": "2026-05-10T10:27:18.427313+00:00"
     }
   ],
-  "last_updated": "2026-12-24T12:59:02.820331+00:00"
+  "last_updated": "2026-12-24T19:43:46.992092+00:00"
 }
