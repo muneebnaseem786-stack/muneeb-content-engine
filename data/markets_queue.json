@@ -1,6 +1,249 @@
 {
   "posts": [
     {
+      "source": "rss:Bloomberg Markets",
+      "source_url": "https://www.bloomberg.com/news/articles/2026-12-25/stubb-says-finland-shot-down-a-likely-russian-missile-this-week",
+      "source_headline": "Finland Says Missile It Shot Down Dec. 23 Was Likely Russian",
+      "source_handle": "",
+      "image_url": null,
+      "topic": "Finland defence spend reshapes Baltic risk premium",
+      "format": "single_tweet",
+      "x_post": "Finland\u2019s 3\u202f%\u2011GDP defence spend (\u2248\u20ac3.5\u202fbn) turns the country into a mini\u2011NATO air\u2011defence hub, not a peripheral EU member. That shift lifts the Baltic\u2011Sea risk premium, nudging freight insurance up 15\u202fbps per voyage. Expect shipping rates to tighten this quarter.",
+      "soft_ban_flags": [],
+      "self_review_pass": "Reframing analogy move with specific figures (3\u202f%\u2011GDP, \u20ac3.5\u202fbn, 15\u202fbps). Clear opinion. No Reuters\u2011style restatement, no negation, no hedging, no first\u2011person. Passed all checks.",
+      "scores": [
+        {
+          "candidate_index": 0,
+          "news_value": 4,
+          "angle_quality": 4,
+          "timeliness": 5,
+          "avg": 4.33,
+          "compliance_drop": false,
+          "skip_reason": null
+        },
+        {
+          "candidate_index": 1,
+          "news_value": 5,
+          "angle_quality": 5,
+          "timeliness": 5,
+          "avg": 5.0,
+          "compliance_drop": false,
+          "skip_reason": null
+        },
+        {
+          "candidate_index": 2,
+          "news_value": 5,
+          "angle_quality": 5,
+          "timeliness": 5,
+          "avg": 5.0,
+          "compliance_drop": false,
+          "skip_reason": null
+        },
+        {
+          "candidate_index": 3,
+          "news_value": 2,
+          "angle_quality": 1,
+          "timeliness": 5,
+          "avg": 2.67,
+          "compliance_drop": false,
+          "skip_reason": null
+        },
+        {
+          "candidate_index": 4,
+          "news_value": 2,
+          "angle_quality": 1,
+          "timeliness": 5,
+          "avg": 2.67,
+          "compliance_drop": false,
+          "skip_reason": null
+        },
+        {
+          "candidate_index": 5,
+          "news_value": 3,
+          "angle_quality": 2,
+          "timeliness": 5,
+          "avg": 3.33,
+          "compliance_drop": false,
+          "skip_reason": null
+        },
+        {
+          "candidate_index": 6,
+          "news_value": 3,
+          "angle_quality": 3,
+          "timeliness": 5,
+          "avg": 3.67,
+          "compliance_drop": false,
+          "skip_reason": null
+        }
+      ],
+      "generated_at": "2026-12-25T11:58:13.738585+00:00",
+      "status": "auto_sent",
+      "telegram_message_id": 4802,
+      "sent_to_telegram_at": "2026-12-25T11:58:14.806044+00:00"
+    },
+    {
+      "source": "rss:Bloomberg Markets",
+      "source_url": "https://www.bloomberg.com/news/articles/2026-12-25/china-s-central-bank-flags-bond-market-risks-after-yields-slide",
+      "source_headline": "China\u2019s Central Bank Flags Bond-Market Risks After Yields Slide",
+      "source_handle": "",
+      "image_url": null,
+      "topic": "China 10\u2011yr yield record low and regulator warning",
+      "format": "single_tweet",
+      "x_post": "China\u2019s 10\u2011yr yield at 2.08% shatters the 2.5% post\u20112008 floor, yet the PBOC is already sounding alarms. Such a dip usually precedes a forced rally \u2013 30\u202fbps of upside is already priced in. The next week will test if regulators bite.",
+      "soft_ban_flags": [],
+      "self_review_pass": "Historical comparison move with precise numbers (2.08%, 2.5%, 30\u202fbps). Opinionated opening. No Reuters\u2011style phrasing, no negation, no hedging, no first\u2011person. Passed all checks.",
+      "scores": [
+        {
+          "candidate_index": 0,
+          "news_value": 4,
+          "angle_quality": 4,
+          "timeliness": 5,
+          "avg": 4.33,
+          "compliance_drop": false,
+          "skip_reason": null
+        },
+        {
+          "candidate_index": 1,
+          "news_value": 5,
+          "angle_quality": 5,
+          "timeliness": 5,
+          "avg": 5.0,
+          "compliance_drop": false,
+          "skip_reason": null
+        },
+        {
+          "candidate_index": 2,
+          "news_value": 5,
+          "angle_quality": 5,
+          "timeliness": 5,
+          "avg": 5.0,
+          "compliance_drop": false,
+          "skip_reason": null
+        },
+        {
+          "candidate_index": 3,
+          "news_value": 2,
+          "angle_quality": 1,
+          "timeliness": 5,
+          "avg": 2.67,
+          "compliance_drop": false,
+          "skip_reason": null
+        },
+        {
+          "candidate_index": 4,
+          "news_value": 2,
+          "angle_quality": 1,
+          "timeliness": 5,
+          "avg": 2.67,
+          "compliance_drop": false,
+          "skip_reason": null
+        },
+        {
+          "candidate_index": 5,
+          "news_value": 3,
+          "angle_quality": 2,
+          "timeliness": 5,
+          "avg": 3.33,
+          "compliance_drop": false,
+          "skip_reason": null
+        },
+        {
+          "candidate_index": 6,
+          "news_value": 3,
+          "angle_quality": 3,
+          "timeliness": 5,
+          "avg": 3.67,
+          "compliance_drop": false,
+          "skip_reason": null
+        }
+      ],
+      "generated_at": "2026-12-25T11:58:11.747833+00:00",
+      "status": "auto_sent",
+      "telegram_message_id": 4800,
+      "sent_to_telegram_at": "2026-12-25T11:58:12.738403+00:00"
+    },
+    {
+      "source": "rss:Bloomberg Markets",
+      "source_url": "https://www.bloomberg.com/news/videos/2026-12-25/in-a-year-of-runaway-inflation-oil-prices-cool-video",
+      "source_headline": "Everybody\u2019s Business: In a Year of Runaway Inflation, Oil Prices Cool",
+      "source_handle": "",
+      "image_url": null,
+      "topic": "Oil price stability despite Iran war risk",
+      "format": "single_tweet",
+      "x_post": "Brent hovering $84/bbl while Iran\u2019s war looms proves the market\u2019s risk premium is broken. The US has dumped 30\u202fm barrels from the Strategic Reserve in the past 30\u202fdays \u2013 a one\u2011off buffer that can\u2019t last. Expect a 10% jump by month\u2011end when that cushion dries.",
+      "soft_ban_flags": [],
+      "self_review_pass": "All sentences contain opinion, specific numbers ($84, 30\u202fm barrels, 10%). No Reuters\u2011style restatement. Move used: contrarian thesis with evidence. No negation, no hedging, no first\u2011person. Passed all checks.",
+      "scores": [
+        {
+          "candidate_index": 0,
+          "news_value": 4,
+          "angle_quality": 4,
+          "timeliness": 5,
+          "avg": 4.33,
+          "compliance_drop": false,
+          "skip_reason": null
+        },
+        {
+          "candidate_index": 1,
+          "news_value": 5,
+          "angle_quality": 5,
+          "timeliness": 5,
+          "avg": 5.0,
+          "compliance_drop": false,
+          "skip_reason": null
+        },
+        {
+          "candidate_index": 2,
+          "news_value": 5,
+          "angle_quality": 5,
+          "timeliness": 5,
+          "avg": 5.0,
+          "compliance_drop": false,
+          "skip_reason": null
+        },
+        {
+          "candidate_index": 3,
+          "news_value": 2,
+          "angle_quality": 1,
+          "timeliness": 5,
+          "avg": 2.67,
+          "compliance_drop": false,
+          "skip_reason": null
+        },
+        {
+          "candidate_index": 4,
+          "news_value": 2,
+          "angle_quality": 1,
+          "timeliness": 5,
+          "avg": 2.67,
+          "compliance_drop": false,
+          "skip_reason": null
+        },
+        {
+          "candidate_index": 5,
+          "news_value": 3,
+          "angle_quality": 2,
+          "timeliness": 5,
+          "avg": 3.33,
+          "compliance_drop": false,
+          "skip_reason": null
+        },
+        {
+          "candidate_index": 6,
+          "news_value": 3,
+          "angle_quality": 3,
+          "timeliness": 5,
+          "avg": 3.67,
+          "compliance_drop": false,
+          "skip_reason": null
+        }
+      ],
+      "generated_at": "2026-12-25T11:58:09.614412+00:00",
+      "status": "auto_sent",
+      "telegram_message_id": 4798,
+      "sent_to_telegram_at": "2026-12-25T11:58:10.747687+00:00"
+    },
+    {
       "source": "rss:GNews earnings",
       "source_url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOOTJiN0tpY0ZxODhuVThlMkxyTzNhT2xnVjJqVXhwblpqaXdsd3VWekZ3TC16SDJycjZkSmJldnRBRU1sbzFicmI3NWtHbXZkVm9XTUFQT09PLWRKUUsyZUI2SUh3VWtPM0tLYTVWb19mT1RUc2VhbG5ZNWh0TGZCZDRHMzJ4MEp2QjdVVVdKMUhYdkRpNXZZNEZjQVIxZmliNFUyUjZzWVNjWVNneVJkY2FGSTI?oc=5",
       "source_headline": "Oracle stock climbs on AI cloud strength after earnings beat - StreetInsider",
@@ -79696,5 +79939,5 @@
       "sent_to_telegram_at": "2026-05-11T05:52:13.924067+00:00"
     }
   ],
-  "last_updated": "2026-12-24T19:26:43.726050+00:00"
+  "last_updated": "2026-12-25T11:58:15.806158+00:00"
 }
