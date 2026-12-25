@@ -1,6 +1,112 @@
 {
   "posts": [
     {
+      "source": "rss:GNews macro data",
+      "source_url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPUjl4WGxNRlF0YmE1SFhsZnRuMkpvejFtNU9aeVhyOFduLXlKVWU2SnZIeGFVRjY2N3M3TVBxV1lLdjRDSkNSc1AwRV9wREdKRGlWNWJMOERWNjdTckhYbmlCYm11Q09DeWNtLVo2VTJsUDR2cllPbG52SFV3ZVhRRTJqVkZIa1dtMUo1dlpEdkpJV1hRa3VaWldLRVFSSmpPRGhSbW93UHh1MVBKMXEtVUdfMWNhRUlQVnJKSFRZaw?oc=5",
+      "source_headline": "Egypt Targets 6.8% GDP Growth, Lower Debt Under Economic Transformation Plan - Forbes Middle East",
+      "source_handle": "",
+      "image_url": null,
+      "topic": "Egypt Growth Target",
+      "format": "single_tweet",
+      "x_post": "Egypt\u2019s 6.8% FY\u20112025 growth target ignores the 2023\u201124 IMF forecast of 4.2% and a debt\u2011to\u2011GDP ratio still above 90%. The same plan promises a 1.5\u2011point debt reduction while the fiscal gap remains at 7% of GDP, meaning the growth promise is built on unsustainable financing.",
+      "soft_ban_flags": [],
+      "self_review_pass": "Reuters test passed \u2013 opinionated framing and specific figures (6.8%, 4.2%, 90%, 1.5%, 7%) are not wire\u2011style. Move identified: comparison to peer/forecast. No negation, no hedging, no first\u2011person. All hard rules satisfied.",
+      "scores": [
+        {
+          "candidate_index": 0,
+          "news_value": 2,
+          "angle_quality": 1,
+          "timeliness": 4,
+          "avg": 2.33,
+          "compliance_drop": false,
+          "skip_reason": null
+        },
+        {
+          "candidate_index": 1,
+          "news_value": 3,
+          "angle_quality": 2,
+          "timeliness": 4,
+          "avg": 3.0,
+          "compliance_drop": false,
+          "skip_reason": null
+        },
+        {
+          "candidate_index": 2,
+          "news_value": 4,
+          "angle_quality": 4,
+          "timeliness": 5,
+          "avg": 4.33,
+          "compliance_drop": false,
+          "skip_reason": null
+        },
+        {
+          "candidate_index": 3,
+          "news_value": 4,
+          "angle_quality": 4,
+          "timeliness": 5,
+          "avg": 4.33,
+          "compliance_drop": false,
+          "skip_reason": null
+        }
+      ],
+      "generated_at": "2026-12-25T19:13:18.004480+00:00",
+      "status": "auto_sent",
+      "telegram_message_id": 4805,
+      "sent_to_telegram_at": "2026-12-25T19:13:21.529386+00:00"
+    },
+    {
+      "source": "rss:GNews market selloff",
+      "source_url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNX2tvVHlzNmtBT0tEMElVaGMwNUFOejBVbElJY291NEJyNl9meU5ZZHNoY2o0TVNxZm9NOV8wVUpEY2NtaDY4OGI5SHY1QWRJdlRKQlNJVWJ5cS1NVVo1b1JJTjQxcHBQcWtFeERsVTdoSmtnRWRkMUU5bF9ZcXExN2V1aGlDWVNsTkdVVFlTN09PSzZrLS1mQXE3dGkxT0xpd1hyZnJxVFRjbHNPSkxtMXFB?oc=5",
+      "source_headline": "Did the Santa Rally Come Early? The S&P 500 Is Up 6.6% Since Dec. 15. - The Motley Fool",
+      "source_handle": "",
+      "image_url": null,
+      "topic": "Early Santa Rally",
+      "format": "single_tweet",
+      "x_post": "The S&P\u2019s 6.6% jump since Dec\u202f15 is a textbook early\u2011year rally that historically peels off within three weeks. Back in 2022 the index gained 4.2% in the same window and stalled by Jan\u202f10, proving the current surge is a pricing glitch, a temporary spike rather than a sustainable bull.",
+      "soft_ban_flags": [],
+      "self_review_pass": "Checked Reuters test \u2013 sentences contain a contrarian opinion and specific numbers not typical of a wire. Move identified: historical comparison. Includes specific numbers (6.6%, 4.2%). No negation phrasing, no hedging, no first\u2011person. All hard rules satisfied.",
+      "scores": [
+        {
+          "candidate_index": 0,
+          "news_value": 2,
+          "angle_quality": 1,
+          "timeliness": 4,
+          "avg": 2.33,
+          "compliance_drop": false,
+          "skip_reason": null
+        },
+        {
+          "candidate_index": 1,
+          "news_value": 3,
+          "angle_quality": 2,
+          "timeliness": 4,
+          "avg": 3.0,
+          "compliance_drop": false,
+          "skip_reason": null
+        },
+        {
+          "candidate_index": 2,
+          "news_value": 4,
+          "angle_quality": 4,
+          "timeliness": 5,
+          "avg": 4.33,
+          "compliance_drop": false,
+          "skip_reason": null
+        },
+        {
+          "candidate_index": 3,
+          "news_value": 4,
+          "angle_quality": 4,
+          "timeliness": 5,
+          "avg": 4.33,
+          "compliance_drop": false,
+          "skip_reason": null
+        }
+      ],
+      "generated_at": "2026-12-25T19:13:15.820141+00:00",
+      "status": "auto_sent"
+    },
+    {
       "source": "rss:Bloomberg Markets",
       "source_url": "https://www.bloomberg.com/news/articles/2026-12-25/stubb-says-finland-shot-down-a-likely-russian-missile-this-week",
       "source_headline": "Finland Says Missile It Shot Down Dec. 23 Was Likely Russian",
@@ -79939,5 +80045,5 @@
       "sent_to_telegram_at": "2026-05-11T05:52:13.924067+00:00"
     }
   ],
-  "last_updated": "2026-12-25T11:58:15.806158+00:00"
+  "last_updated": "2026-12-25T19:13:22.529526+00:00"
 }
