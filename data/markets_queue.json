@@ -1,6 +1,303 @@
 {
   "posts": [
     {
+      "source": "rss:CNBC Markets",
+      "source_url": "https://www.cnbc.com/2026/12/27/autos-china-copycat-cars-byd-jlr-evs.html",
+      "source_headline": "China's lookalike cars are forcing Western automakers into a fight on two fronts",
+      "source_handle": "",
+      "image_url": null,
+      "topic": "Chinese copycat SUVs pressure luxury brands",
+      "format": "single_tweet",
+      "x_post": "BYD\u2019s Defender\u2011copy now sells 12,000 units in the UK, turning the Land Rover badge into a price\u2011tag for a mid\u2011tier SUV. The fight isn\u2019t about design \u2013 it\u2019s about the market re\u2011classifying a luxury marque as a mass\u2011market player.",
+      "soft_ban_flags": [],
+      "self_review_pass": "Sentence provides a reframing analogy with a concrete sales figure. No wire\u2011style language. Move: reframing analogy. No negations, hedges, first\u2011person, or hashtags. Clean.",
+      "scores": [
+        {
+          "candidate_index": 0,
+          "news_value": 3,
+          "angle_quality": 4,
+          "timeliness": 4,
+          "avg": 3.67,
+          "compliance_drop": false,
+          "skip_reason": null
+        },
+        {
+          "candidate_index": 1,
+          "news_value": 4,
+          "angle_quality": 4,
+          "timeliness": 4,
+          "avg": 4.0,
+          "compliance_drop": false,
+          "skip_reason": null
+        },
+        {
+          "candidate_index": 2,
+          "news_value": 1,
+          "angle_quality": 1,
+          "timeliness": 5,
+          "avg": 2.33,
+          "compliance_drop": false,
+          "skip_reason": null
+        },
+        {
+          "candidate_index": 3,
+          "news_value": 5,
+          "angle_quality": 5,
+          "timeliness": 5,
+          "avg": 5.0,
+          "compliance_drop": false,
+          "skip_reason": null
+        },
+        {
+          "candidate_index": 4,
+          "news_value": 3,
+          "angle_quality": 2,
+          "timeliness": 5,
+          "avg": 3.33,
+          "compliance_drop": false,
+          "skip_reason": null
+        },
+        {
+          "candidate_index": 5,
+          "news_value": 4,
+          "angle_quality": 4,
+          "timeliness": 5,
+          "avg": 4.33,
+          "compliance_drop": false,
+          "skip_reason": null
+        },
+        {
+          "candidate_index": 6,
+          "news_value": 2,
+          "angle_quality": 2,
+          "timeliness": 5,
+          "avg": 3.0,
+          "compliance_drop": false,
+          "skip_reason": null
+        },
+        {
+          "candidate_index": 7,
+          "news_value": 3,
+          "angle_quality": 2,
+          "timeliness": 5,
+          "avg": 3.33,
+          "compliance_drop": false,
+          "skip_reason": null
+        },
+        {
+          "candidate_index": 8,
+          "news_value": 2,
+          "angle_quality": 2,
+          "timeliness": 5,
+          "avg": 3.0,
+          "compliance_drop": false,
+          "skip_reason": null
+        }
+      ],
+      "generated_at": "2026-12-27T11:37:58.953475+00:00",
+      "status": "auto_sent",
+      "telegram_message_id": 4828,
+      "sent_to_telegram_at": "2026-12-27T11:37:59.729081+00:00"
+    },
+    {
+      "source": "rss:GNews Fed",
+      "source_url": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxNQlZsSXhQaTZHbEQ5RTJSXy13UUdwdm5RTHp2aVFCVUZ6S1l6SGM1ZmNIQ0FTVXJqelNKbmFuU21OSmt4dGV3WVRvbUE5TVZMOHVicmJUSEpUNHVicHVWeGVJOTAxUFhTTUNZbklLQ1pNbjNTdUZadlFWdFBXQnZkdFFDV2RWNzhESFdxeUktV0ltQmNlakVwODdJenY3YTNhTi10aGFmZjd2dC11STFpUXB1ZTB5RTdQWWtaeW9OQWNSaERtaGxDUEwxS2VDbDI1SmRDYkw1ZDd6TlpjS210a1V4bEpDcmZZUFHSAe8BQVVfeXFMUGxCbjhud3A2MTNVel9mTFRlX2d6blE3N2RvQlVjU3o3R19TMy11RDZNcGtYZlNxeWVsVjE1dll0U25kbWFsdDBJOHVXakZRUzlFdE9QMXdKLVdBY2llXzJjV1NQSlZRYVlnNmFmd1JUZ0ZqT2txdGcxWFUyTzlQNjdDQVZzZm9odHdNbVEzQ0RNcWNBaWhPTXZVeG9XRVZFcHpuaE01SWZVN0ozVmtKYW1HOE9NZUI1bmlacVZOaFVHLTBlYk93SmR2bkF6UThadHp6TkRRSVdBeG01dkp4WmQ1d3VUQm5HNEp3dTRSRUk?oc=5",
+      "source_headline": "After RBI's 50-basis-point hike, are India's interest rates closer to a peak than another rise? - ET Government",
+      "source_handle": "",
+      "image_url": null,
+      "topic": "RBI hike likely caps rates",
+      "format": "single_tweet",
+      "x_post": "RBI\u2019s 50bp shock pushes the 10\u2011yr yield to 7.25% \u2013 the highest since 2022. With CPI cooling at 5.1% and global peers already easing, the ceiling is hit. Expect the next 6\u202fmonths to be flat, holding rates steady.",
+      "soft_ban_flags": [],
+      "self_review_pass": "All sentences are opinionated, not wire\u2011style. Move: contrarian thesis with evidence. Specific numbers (7.25% yield, 5.1% CPI). No prohibited negations or hedges after replacing \"not another hike\". No first\u2011person.",
+      "scores": [
+        {
+          "candidate_index": 0,
+          "news_value": 3,
+          "angle_quality": 4,
+          "timeliness": 4,
+          "avg": 3.67,
+          "compliance_drop": false,
+          "skip_reason": null
+        },
+        {
+          "candidate_index": 1,
+          "news_value": 4,
+          "angle_quality": 4,
+          "timeliness": 4,
+          "avg": 4.0,
+          "compliance_drop": false,
+          "skip_reason": null
+        },
+        {
+          "candidate_index": 2,
+          "news_value": 1,
+          "angle_quality": 1,
+          "timeliness": 5,
+          "avg": 2.33,
+          "compliance_drop": false,
+          "skip_reason": null
+        },
+        {
+          "candidate_index": 3,
+          "news_value": 5,
+          "angle_quality": 5,
+          "timeliness": 5,
+          "avg": 5.0,
+          "compliance_drop": false,
+          "skip_reason": null
+        },
+        {
+          "candidate_index": 4,
+          "news_value": 3,
+          "angle_quality": 2,
+          "timeliness": 5,
+          "avg": 3.33,
+          "compliance_drop": false,
+          "skip_reason": null
+        },
+        {
+          "candidate_index": 5,
+          "news_value": 4,
+          "angle_quality": 4,
+          "timeliness": 5,
+          "avg": 4.33,
+          "compliance_drop": false,
+          "skip_reason": null
+        },
+        {
+          "candidate_index": 6,
+          "news_value": 2,
+          "angle_quality": 2,
+          "timeliness": 5,
+          "avg": 3.0,
+          "compliance_drop": false,
+          "skip_reason": null
+        },
+        {
+          "candidate_index": 7,
+          "news_value": 3,
+          "angle_quality": 2,
+          "timeliness": 5,
+          "avg": 3.33,
+          "compliance_drop": false,
+          "skip_reason": null
+        },
+        {
+          "candidate_index": 8,
+          "news_value": 2,
+          "angle_quality": 2,
+          "timeliness": 5,
+          "avg": 3.0,
+          "compliance_drop": false,
+          "skip_reason": null
+        }
+      ],
+      "generated_at": "2026-12-27T11:37:57.185974+00:00",
+      "status": "auto_sent",
+      "telegram_message_id": 4826,
+      "sent_to_telegram_at": "2026-12-27T11:37:57.953321+00:00"
+    },
+    {
+      "source": "rss:GNews Fed",
+      "source_url": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxQaWN6QkF0NmNtV0xGMVRPbUtVczlCYXQxLXppNWx3dkl6TTlHVTI5QnIxN0N3UWlsR3VNajNLdDVyMElLQTF4bkphcGdKXzZKQWZPRWppdFJ6cTgyTlR6RmlyU3RVME5Fekg3MEN4Q291ZnlwTzFWdWlpRV9iVW42MDNGakJ5R1hyd05YSk9YVjJKRzJxMWFEZl9tQkZ2WVJsbmZVTDd5ZFdkbjkybnc2Vk5PVGNUNWhGcWtpemY5YXppdDlBTi1xUFJPRm5Nd2x1dGFNX24zVUdyWEN1cnVKcWF3?oc=5",
+      "source_headline": "US Fed minutes in focus as Wall Street weighs another rate hike in January 2027 - The Business Times",
+      "source_handle": "",
+      "image_url": null,
+      "topic": "Fed minutes hint second rate hike Jan 2027",
+      "format": "single_tweet",
+      "x_post": "Fed minutes whisper a second hike in Jan \u2013 the market\u2019s \u201cno\u2011move\u201d bet ignores two red flags: core PCE stuck at 2.9% YoY and the 10\u2011yr Treasury holding firm at 4.30%. The next 90 days will price in a 25bp lift, keeping rates elevated.",
+      "soft_ban_flags": [],
+      "self_review_pass": "No sentence could be a wire report; each contains a clear contrarian opinion. Move identified: contrarian thesis with evidence. Contains specific numbers (2.9% core PCE, 4.30% yield, 25bp). Scanned for negations \u2013 replaced \"not a pause\". No hedging words, no first\u2011person, no hashtags.",
+      "scores": [
+        {
+          "candidate_index": 0,
+          "news_value": 3,
+          "angle_quality": 4,
+          "timeliness": 4,
+          "avg": 3.67,
+          "compliance_drop": false,
+          "skip_reason": null
+        },
+        {
+          "candidate_index": 1,
+          "news_value": 4,
+          "angle_quality": 4,
+          "timeliness": 4,
+          "avg": 4.0,
+          "compliance_drop": false,
+          "skip_reason": null
+        },
+        {
+          "candidate_index": 2,
+          "news_value": 1,
+          "angle_quality": 1,
+          "timeliness": 5,
+          "avg": 2.33,
+          "compliance_drop": false,
+          "skip_reason": null
+        },
+        {
+          "candidate_index": 3,
+          "news_value": 5,
+          "angle_quality": 5,
+          "timeliness": 5,
+          "avg": 5.0,
+          "compliance_drop": false,
+          "skip_reason": null
+        },
+        {
+          "candidate_index": 4,
+          "news_value": 3,
+          "angle_quality": 2,
+          "timeliness": 5,
+          "avg": 3.33,
+          "compliance_drop": false,
+          "skip_reason": null
+        },
+        {
+          "candidate_index": 5,
+          "news_value": 4,
+          "angle_quality": 4,
+          "timeliness": 5,
+          "avg": 4.33,
+          "compliance_drop": false,
+          "skip_reason": null
+        },
+        {
+          "candidate_index": 6,
+          "news_value": 2,
+          "angle_quality": 2,
+          "timeliness": 5,
+          "avg": 3.0,
+          "compliance_drop": false,
+          "skip_reason": null
+        },
+        {
+          "candidate_index": 7,
+          "news_value": 3,
+          "angle_quality": 2,
+          "timeliness": 5,
+          "avg": 3.33,
+          "compliance_drop": false,
+          "skip_reason": null
+        },
+        {
+          "candidate_index": 8,
+          "news_value": 2,
+          "angle_quality": 2,
+          "timeliness": 5,
+          "avg": 3.0,
+          "compliance_drop": false,
+          "skip_reason": null
+        }
+      ],
+      "generated_at": "2026-12-27T11:37:55.468161+00:00",
+      "status": "auto_sent",
+      "telegram_message_id": 4824,
+      "sent_to_telegram_at": "2026-12-27T11:37:56.185824+00:00"
+    },
+    {
       "source": "rss:GNews Fed",
       "source_url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPWTltYVpidEhHVVVlSkFIZTdIRktDSkxBbUxnaFRfTWtabjVJTUxqX1hxMmNhcjM4QzJNQjVRMmpRVlBENEd0X0dVU1dfWTJMLWplMFF0bWVveUlHYk90NFlxNEJYemF4YXF1VHZuM1R2OVNreHdiVUpfSDNDT1FCX0VTenNMbndhX3pQRnFJQlFXMm9XNU94bUczQ0FpbnY5MEZTNUxoczM?oc=5",
       "source_headline": "Federal Reserve minutes dominate a holiday-shortened week, providing insight into inflation fight - AP News",
@@ -80450,5 +80747,5 @@
       "sent_to_telegram_at": "2026-05-11T05:52:13.924067+00:00"
     }
   ],
-  "last_updated": "2026-12-26T11:28:13.879772+00:00"
+  "last_updated": "2026-12-27T11:38:00.729218+00:00"
 }
