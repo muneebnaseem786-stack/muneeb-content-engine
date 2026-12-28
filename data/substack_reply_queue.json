@@ -1,6 +1,31 @@
 {
   "items": [
     {
+      "publication_name": "Lenny's Newsletter",
+      "publication_handle": "lennysnewsletter",
+      "content_url": "https://lennysnewsletter.substack.com/p/inside-looms-ai-playbook-codex-cursor",
+      "content_title": "Inside Loom\u2019s AI playbook: Codex, Cursor, and tiny teams",
+      "content_excerpt": "Watch now (27 mins) | &#127897;&#65039; Loom&#8217;s Zach Waugh and Rick Messer show how they rebuilt the Loom Mac app from scratch with AI in six weeks",
+      "content_type": "article",
+      "action": "RESTACK",
+      "restack_comment": "Loom shows how a tiny team can ship AI-enhanced software in six weeks - a playbook worth copying for fintech builders.",
+      "reply_text": "",
+      "action_reason": "The article stands on its own and Muneeb can simply highlight the fast AI\u2011enabled build as a useful model for fintech teams.",
+      "self_review_pass": "Checked that the restack is under 150 characters, contains no em\u2011dash, no banned phrasing, and aligns with Muneeb's voice.",
+      "generated_at": "2026-12-28T15:11:41.257316+00:00",
+      "status": "auto_sent",
+      "jury": {
+        "relevance": 0,
+        "voice_match": 0,
+        "compliance": "UNKNOWN",
+        "violations": [],
+        "verdict": "PASS",
+        "verdict_reason": "jury_error: 404 Client Error: Not Found for url: https://api.groq.com/openai/v1/chat/completions"
+      },
+      "telegram_message_id": 4847,
+      "sent_to_telegram_at": "2026-12-28T15:11:41.257316+00:00"
+    },
+    {
       "publication_name": "Exponential View",
       "publication_handle": "exponentialview",
       "content_url": "https://exponentialview.substack.com/p/the-exponential-gap-in-2027",
@@ -3814,5 +3839,5 @@
       "sent_to_telegram_at": "2026-05-10T10:27:18.427313+00:00"
     }
   ],
-  "last_updated": "2026-12-27T12:24:21.004075+00:00"
+  "last_updated": "2026-12-28T15:11:41.257316+00:00"
 }
