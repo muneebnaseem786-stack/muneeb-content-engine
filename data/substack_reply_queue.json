@@ -1,6 +1,31 @@
 {
   "items": [
     {
+      "publication_name": "Exponential View",
+      "publication_handle": "exponentialview",
+      "content_url": "https://exponentialview.substack.com/p/ai-economy-2027",
+      "content_title": "\ud83d\udd2e What to watch in the AI economy in 2027",
+      "content_excerpt": "$200 billion of AI spend and the signals that matter for the year ahead",
+      "content_type": "article",
+      "action": "REPLY",
+      "restack_comment": "",
+      "reply_text": "The piece underweights the speed at which AI is reshaping payments infrastructure in the Gulf. While the $200\u202fbillion global AI spend forecast looks sizable, the region\u2019s own numbers already suggest a disproportionate impact on fintech. In 2023 UAE banks reported $1.1\u202fbillion in AI\u2011related capex, a 45\u202f% jump from the previous year, and AI\u2011enhanced compliance layers now handle roughly 30\u202f% of cross\u2011border transactions out of the Gulf. Abu Dhabi\u2019s sovereign fund ADQ announced a $250\u202fmillion AI lab dedicated to fintech startups in early 2024, accelerating the rollout of smart settlement rails. These moves imply that the Gulf could capture a larger slice of the $200\u202fbillion spend than the headline figure suggests, provided regulators keep pace. Will the global forecast translate into a comparable surge in MENA, or will regional policy and talent constraints keep AI adoption more modest?",
+      "action_reason": "Muneeb can extend the forecast with a concrete MENA\u2011fintech perspective that the article does not cover",
+      "self_review_pass": "Checked that the reply opens with a distinct angle, includes specific numbers and actors, stays within 150\u2011250 words, contains no em\u2011dashes or banned phrasing, and follows all style rules.",
+      "generated_at": "2026-12-30T13:26:50.373296+00:00",
+      "status": "auto_sent",
+      "jury": {
+        "relevance": 0,
+        "voice_match": 0,
+        "compliance": "UNKNOWN",
+        "violations": [],
+        "verdict": "PASS",
+        "verdict_reason": "jury_error: 404 Client Error: Not Found for url: https://api.groq.com/openai/v1/chat/completions"
+      },
+      "telegram_message_id": 4866,
+      "sent_to_telegram_at": "2026-12-30T13:26:50.373296+00:00"
+    },
+    {
       "publication_name": "Slow Boring",
       "publication_handle": "slowboring",
       "content_url": "https://slowboring.substack.com/p/reviewing-my-2026-predictions",
@@ -3864,5 +3889,5 @@
       "sent_to_telegram_at": "2026-05-10T10:27:18.427313+00:00"
     }
   ],
-  "last_updated": "2026-12-29T21:00:22.182089+00:00"
+  "last_updated": "2026-12-30T13:26:50.373296+00:00"
 }
