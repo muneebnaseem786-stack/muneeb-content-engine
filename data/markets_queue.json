@@ -1,6 +1,519 @@
 {
   "posts": [
     {
+      "source": "rss:Bloomberg Markets",
+      "source_url": "https://www.bloomberg.com/news/articles/2027-01-01/indian-companies-raise-33-9-billion-under-rbi-s-swap-window",
+      "source_headline": "Indian Companies Raise $33.9 Billion Under RBI\u2019s Swap Window",
+      "source_handle": "",
+      "image_url": null,
+      "topic": "Indian corporate offshore debt via RBI swap",
+      "format": "single_tweet",
+      "x_post": "Indian state-run entities raising $33.9 billion through the RBI swap window reveals central banks quietly subsidizing corporate foreign debt duration. Lower hedging costs masked the underlying currency risk while driving offshore debt sales to record levels.",
+      "soft_ban_flags": [],
+      "self_review_pass": "Scanned for negations and hedges. Cleaned up any potential softeners. Applied Move 4 (contrarian thesis with specific number). Opinion test passed: frames central bank action as a subsidy hiding risk.",
+      "scores": [
+        {
+          "candidate_index": 0,
+          "news_value": 4,
+          "angle_quality": 4,
+          "timeliness": 4,
+          "avg": 4.0,
+          "compliance_drop": false,
+          "skip_reason": null
+        },
+        {
+          "candidate_index": 1,
+          "news_value": 1,
+          "angle_quality": 1,
+          "timeliness": 3,
+          "avg": 1.67,
+          "compliance_drop": false,
+          "skip_reason": "local news event with no market angle"
+        },
+        {
+          "candidate_index": 2,
+          "news_value": 3,
+          "angle_quality": 2,
+          "timeliness": 4,
+          "avg": 3.0,
+          "compliance_drop": false,
+          "skip_reason": "headline restatement without distinct contrarian take"
+        },
+        {
+          "candidate_index": 3,
+          "news_value": 1,
+          "angle_quality": 1,
+          "timeliness": 1,
+          "avg": 1.0,
+          "compliance_drop": false,
+          "skip_reason": "podcast archive link"
+        },
+        {
+          "candidate_index": 4,
+          "news_value": 3,
+          "angle_quality": 3,
+          "timeliness": 4,
+          "avg": 3.33,
+          "compliance_drop": false,
+          "skip_reason": "average below 3.5 threshold"
+        },
+        {
+          "candidate_index": 5,
+          "news_value": 3,
+          "angle_quality": 2,
+          "timeliness": 3,
+          "avg": 2.67,
+          "compliance_drop": false,
+          "skip_reason": "speculative geopolitical commentary"
+        },
+        {
+          "candidate_index": 6,
+          "news_value": 2,
+          "angle_quality": 1,
+          "timeliness": 2,
+          "avg": 1.67,
+          "compliance_drop": false,
+          "skip_reason": "generic commentary on fed outlook"
+        },
+        {
+          "candidate_index": 7,
+          "news_value": 3,
+          "angle_quality": 2,
+          "timeliness": 4,
+          "avg": 3.0,
+          "compliance_drop": false,
+          "skip_reason": "forecast reporting without strong wedge"
+        },
+        {
+          "candidate_index": 8,
+          "news_value": 4,
+          "angle_quality": 4,
+          "timeliness": 4,
+          "avg": 4.0,
+          "compliance_drop": false,
+          "skip_reason": null
+        },
+        {
+          "candidate_index": 9,
+          "news_value": 4,
+          "angle_quality": 5,
+          "timeliness": 4,
+          "avg": 4.33,
+          "compliance_drop": false,
+          "skip_reason": null
+        },
+        {
+          "candidate_index": 10,
+          "news_value": 1,
+          "angle_quality": 1,
+          "timeliness": 2,
+          "avg": 1.33,
+          "compliance_drop": false,
+          "skip_reason": "micro-cap allotment status update"
+        },
+        {
+          "candidate_index": 11,
+          "news_value": 2,
+          "angle_quality": 1,
+          "timeliness": 3,
+          "avg": 2.0,
+          "compliance_drop": false,
+          "skip_reason": "retail price action noise"
+        },
+        {
+          "candidate_index": 12,
+          "news_value": 3,
+          "angle_quality": 2,
+          "timeliness": 3,
+          "avg": 2.67,
+          "compliance_drop": false,
+          "skip_reason": "macro estimate restatement"
+        },
+        {
+          "candidate_index": 13,
+          "news_value": 2,
+          "angle_quality": 1,
+          "timeliness": 2,
+          "avg": 1.67,
+          "compliance_drop": false,
+          "skip_reason": "historical retrospective"
+        },
+        {
+          "candidate_index": 14,
+          "news_value": 1,
+          "angle_quality": 1,
+          "timeliness": 2,
+          "avg": 1.33,
+          "compliance_drop": false,
+          "skip_reason": "political rhetoric"
+        },
+        {
+          "candidate_index": 15,
+          "news_value": 2,
+          "angle_quality": 1,
+          "timeliness": 2,
+          "avg": 1.67,
+          "compliance_drop": false,
+          "skip_reason": "opinion piece on past growth data"
+        },
+        {
+          "candidate_index": 16,
+          "news_value": 1,
+          "angle_quality": 1,
+          "timeliness": 2,
+          "avg": 1.33,
+          "compliance_drop": false,
+          "skip_reason": "local political dispute"
+        }
+      ],
+      "generated_at": "2027-01-01T13:26:45.611184+00:00",
+      "status": "auto_sent",
+      "telegram_message_id": 4892,
+      "sent_to_telegram_at": "2027-01-01T13:26:46.420978+00:00"
+    },
+    {
+      "source": "rss:GNews sovereign wealth",
+      "source_url": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxNeVRmLV90bUd3OEZMQzFGZEd2RUZpTEZObDlEYWd0SkdXdHNsNGJDd2pYUUxsTWY1VGRMejdwem9sU2JwdTJJWERHTWloaFhfa0ZkbThidGpLUmJ6TWhhbl9aSUwxMWVpWDNRZXBTOFB0NFgzaE5aWGgtN2pyTXRYWnV3QWdpQU41WGwyQUxDTWplYUpBQkI0ekFHUDV0ck1zREJhOFlXX1prdktYTVVFODhvczhGUnEtRnllWWJ6dmJja0dYSXZ5cDBPekpucmtwMHBzQkdoWFJBTzNMRHk4SXNXOHI?oc=5",
+      "source_headline": "Mubadala returns to top of global sovereign investment rankings after spending boost in 2026 - The National",
+      "source_handle": "",
+      "image_url": null,
+      "topic": "Mubadala global ranking return",
+      "format": "single_tweet",
+      "x_post": "Mubadala reclaiming the top global sovereign investment spot after deploying capital through 2026 shows Gulf funds operating as industrial conglomerates rather than passive LPs. Direct equity control of energy transition supply chains replaced passive US private equity check-writing.",
+      "soft_ban_flags": [],
+      "self_review_pass": "Scanned for negations, hedges, and em-dashes. None present. Used Move 1 (Reframing analogy). Opinion test passed: defines sovereign funds as operating entities rather than LPs.",
+      "scores": [
+        {
+          "candidate_index": 0,
+          "news_value": 4,
+          "angle_quality": 4,
+          "timeliness": 4,
+          "avg": 4.0,
+          "compliance_drop": false,
+          "skip_reason": null
+        },
+        {
+          "candidate_index": 1,
+          "news_value": 1,
+          "angle_quality": 1,
+          "timeliness": 3,
+          "avg": 1.67,
+          "compliance_drop": false,
+          "skip_reason": "local news event with no market angle"
+        },
+        {
+          "candidate_index": 2,
+          "news_value": 3,
+          "angle_quality": 2,
+          "timeliness": 4,
+          "avg": 3.0,
+          "compliance_drop": false,
+          "skip_reason": "headline restatement without distinct contrarian take"
+        },
+        {
+          "candidate_index": 3,
+          "news_value": 1,
+          "angle_quality": 1,
+          "timeliness": 1,
+          "avg": 1.0,
+          "compliance_drop": false,
+          "skip_reason": "podcast archive link"
+        },
+        {
+          "candidate_index": 4,
+          "news_value": 3,
+          "angle_quality": 3,
+          "timeliness": 4,
+          "avg": 3.33,
+          "compliance_drop": false,
+          "skip_reason": "average below 3.5 threshold"
+        },
+        {
+          "candidate_index": 5,
+          "news_value": 3,
+          "angle_quality": 2,
+          "timeliness": 3,
+          "avg": 2.67,
+          "compliance_drop": false,
+          "skip_reason": "speculative geopolitical commentary"
+        },
+        {
+          "candidate_index": 6,
+          "news_value": 2,
+          "angle_quality": 1,
+          "timeliness": 2,
+          "avg": 1.67,
+          "compliance_drop": false,
+          "skip_reason": "generic commentary on fed outlook"
+        },
+        {
+          "candidate_index": 7,
+          "news_value": 3,
+          "angle_quality": 2,
+          "timeliness": 4,
+          "avg": 3.0,
+          "compliance_drop": false,
+          "skip_reason": "forecast reporting without strong wedge"
+        },
+        {
+          "candidate_index": 8,
+          "news_value": 4,
+          "angle_quality": 4,
+          "timeliness": 4,
+          "avg": 4.0,
+          "compliance_drop": false,
+          "skip_reason": null
+        },
+        {
+          "candidate_index": 9,
+          "news_value": 4,
+          "angle_quality": 5,
+          "timeliness": 4,
+          "avg": 4.33,
+          "compliance_drop": false,
+          "skip_reason": null
+        },
+        {
+          "candidate_index": 10,
+          "news_value": 1,
+          "angle_quality": 1,
+          "timeliness": 2,
+          "avg": 1.33,
+          "compliance_drop": false,
+          "skip_reason": "micro-cap allotment status update"
+        },
+        {
+          "candidate_index": 11,
+          "news_value": 2,
+          "angle_quality": 1,
+          "timeliness": 3,
+          "avg": 2.0,
+          "compliance_drop": false,
+          "skip_reason": "retail price action noise"
+        },
+        {
+          "candidate_index": 12,
+          "news_value": 3,
+          "angle_quality": 2,
+          "timeliness": 3,
+          "avg": 2.67,
+          "compliance_drop": false,
+          "skip_reason": "macro estimate restatement"
+        },
+        {
+          "candidate_index": 13,
+          "news_value": 2,
+          "angle_quality": 1,
+          "timeliness": 2,
+          "avg": 1.67,
+          "compliance_drop": false,
+          "skip_reason": "historical retrospective"
+        },
+        {
+          "candidate_index": 14,
+          "news_value": 1,
+          "angle_quality": 1,
+          "timeliness": 2,
+          "avg": 1.33,
+          "compliance_drop": false,
+          "skip_reason": "political rhetoric"
+        },
+        {
+          "candidate_index": 15,
+          "news_value": 2,
+          "angle_quality": 1,
+          "timeliness": 2,
+          "avg": 1.67,
+          "compliance_drop": false,
+          "skip_reason": "opinion piece on past growth data"
+        },
+        {
+          "candidate_index": 16,
+          "news_value": 1,
+          "angle_quality": 1,
+          "timeliness": 2,
+          "avg": 1.33,
+          "compliance_drop": false,
+          "skip_reason": "local political dispute"
+        }
+      ],
+      "generated_at": "2027-01-01T13:26:43.816318+00:00",
+      "status": "auto_sent",
+      "telegram_message_id": 4890,
+      "sent_to_telegram_at": "2027-01-01T13:26:44.611028+00:00"
+    },
+    {
+      "source": "rss:GNews sovereign wealth",
+      "source_url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE56UHYtVEZad0s2czhQSnU1TmVJc1daVFdDN1p3TXpCcVZIeEdQYllSSEZsTHMyS0R6aXJMSFR1N2RCdHBVdDJvbnlocVk1a2xoQ2Jkbg?oc=5",
+      "source_headline": "Global Sovereign Funds Quadruple China Investment as US Share Falls - bloomingbit",
+      "source_handle": "",
+      "image_url": null,
+      "topic": "Sovereign wealth fund capital reallocation",
+      "format": "single_tweet",
+      "x_post": "Global sovereign funds quadrupling China allocations while cutting US exposure points to a structural split in reserve management. State capital stopped chasing US mega-cap tech multiples and started buying domestic production capacity at single-digit earnings yields.",
+      "soft_ban_flags": [],
+      "self_review_pass": "Scanned for negations, hedges, em-dashes, and first-person pronouns. None found. Affirmative framing used throughout. Opinion test passed: asserts a structural rotation away from US multiples.",
+      "scores": [
+        {
+          "candidate_index": 0,
+          "news_value": 4,
+          "angle_quality": 4,
+          "timeliness": 4,
+          "avg": 4.0,
+          "compliance_drop": false,
+          "skip_reason": null
+        },
+        {
+          "candidate_index": 1,
+          "news_value": 1,
+          "angle_quality": 1,
+          "timeliness": 3,
+          "avg": 1.67,
+          "compliance_drop": false,
+          "skip_reason": "local news event with no market angle"
+        },
+        {
+          "candidate_index": 2,
+          "news_value": 3,
+          "angle_quality": 2,
+          "timeliness": 4,
+          "avg": 3.0,
+          "compliance_drop": false,
+          "skip_reason": "headline restatement without distinct contrarian take"
+        },
+        {
+          "candidate_index": 3,
+          "news_value": 1,
+          "angle_quality": 1,
+          "timeliness": 1,
+          "avg": 1.0,
+          "compliance_drop": false,
+          "skip_reason": "podcast archive link"
+        },
+        {
+          "candidate_index": 4,
+          "news_value": 3,
+          "angle_quality": 3,
+          "timeliness": 4,
+          "avg": 3.33,
+          "compliance_drop": false,
+          "skip_reason": "average below 3.5 threshold"
+        },
+        {
+          "candidate_index": 5,
+          "news_value": 3,
+          "angle_quality": 2,
+          "timeliness": 3,
+          "avg": 2.67,
+          "compliance_drop": false,
+          "skip_reason": "speculative geopolitical commentary"
+        },
+        {
+          "candidate_index": 6,
+          "news_value": 2,
+          "angle_quality": 1,
+          "timeliness": 2,
+          "avg": 1.67,
+          "compliance_drop": false,
+          "skip_reason": "generic commentary on fed outlook"
+        },
+        {
+          "candidate_index": 7,
+          "news_value": 3,
+          "angle_quality": 2,
+          "timeliness": 4,
+          "avg": 3.0,
+          "compliance_drop": false,
+          "skip_reason": "forecast reporting without strong wedge"
+        },
+        {
+          "candidate_index": 8,
+          "news_value": 4,
+          "angle_quality": 4,
+          "timeliness": 4,
+          "avg": 4.0,
+          "compliance_drop": false,
+          "skip_reason": null
+        },
+        {
+          "candidate_index": 9,
+          "news_value": 4,
+          "angle_quality": 5,
+          "timeliness": 4,
+          "avg": 4.33,
+          "compliance_drop": false,
+          "skip_reason": null
+        },
+        {
+          "candidate_index": 10,
+          "news_value": 1,
+          "angle_quality": 1,
+          "timeliness": 2,
+          "avg": 1.33,
+          "compliance_drop": false,
+          "skip_reason": "micro-cap allotment status update"
+        },
+        {
+          "candidate_index": 11,
+          "news_value": 2,
+          "angle_quality": 1,
+          "timeliness": 3,
+          "avg": 2.0,
+          "compliance_drop": false,
+          "skip_reason": "retail price action noise"
+        },
+        {
+          "candidate_index": 12,
+          "news_value": 3,
+          "angle_quality": 2,
+          "timeliness": 3,
+          "avg": 2.67,
+          "compliance_drop": false,
+          "skip_reason": "macro estimate restatement"
+        },
+        {
+          "candidate_index": 13,
+          "news_value": 2,
+          "angle_quality": 1,
+          "timeliness": 2,
+          "avg": 1.67,
+          "compliance_drop": false,
+          "skip_reason": "historical retrospective"
+        },
+        {
+          "candidate_index": 14,
+          "news_value": 1,
+          "angle_quality": 1,
+          "timeliness": 2,
+          "avg": 1.33,
+          "compliance_drop": false,
+          "skip_reason": "political rhetoric"
+        },
+        {
+          "candidate_index": 15,
+          "news_value": 2,
+          "angle_quality": 1,
+          "timeliness": 2,
+          "avg": 1.67,
+          "compliance_drop": false,
+          "skip_reason": "opinion piece on past growth data"
+        },
+        {
+          "candidate_index": 16,
+          "news_value": 1,
+          "angle_quality": 1,
+          "timeliness": 2,
+          "avg": 1.33,
+          "compliance_drop": false,
+          "skip_reason": "local political dispute"
+        }
+      ],
+      "generated_at": "2027-01-01T13:26:41.987663+00:00",
+      "status": "auto_sent",
+      "telegram_message_id": 4888,
+      "sent_to_telegram_at": "2027-01-01T13:26:42.816163+00:00"
+    },
+    {
       "source": "rss:CNBC Markets",
       "source_url": "https://www.cnbc.com/2026/12/31/copper-prices-trump-tariff.html",
       "source_headline": "Copper prices jump the most since July 2025 after Trump\u2019s 15% tariff",
@@ -82988,5 +83501,5 @@
       "sent_to_telegram_at": "2026-05-11T05:52:13.924067+00:00"
     }
   ],
-  "last_updated": "2026-12-31T20:26:02.291587+00:00"
+  "last_updated": "2027-01-01T13:26:47.421117+00:00"
 }
